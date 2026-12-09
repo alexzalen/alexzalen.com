@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PPM over PPA: slides</title>
+<meta name="robots" content="noindex">
+<!-- Short link for the PPM talk slides (Alex #4534, 9 Dec 2026): https://alexzalen.com/events/2026/1210/ppm-over-ppa/
+     Sends the viewer to the Radboud GitLab copy if it answers within a few seconds, otherwise to the backup copy on this
+     site (/events/2026/1210/ppm-over-ppa/backup/). The check loads a tiny script from the GitLab copy (ppm_talk/alive.js): it only counts as
+     "up" if that script really runs, so an error page, a login wall or a hanging server all go to the backup.
+     Source: ppa_present_261105/talk_v1/hosting/ppm_link.html; published by talk_v1/tools/publish_ppm.sh. -->
+<style>
+html,body{margin:0;height:100%;background:#1c1c1c;color:#f2f2f2;font:16px/1.45 "Helvetica Neue",Helvetica,Arial,sans-serif}
+main{position:fixed;left:16px;top:16px;max-width:calc(100% - 32px);box-sizing:border-box;padding:14px 18px;border-radius:12px;
+ background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);box-shadow:0 8px 26px rgba(0,0,0,.45)}
+p{margin:0 0 .5em}p:last-child{margin:0}
+.k{opacity:.72}
+a{color:#fff;font-weight:600}
+</style></head>
+<body>
+<main>
+<p id="st">Opening the slides&hellip;</p>
+<p class="k">If nothing happens: <a id="l1" href="https://ppa-talk-mobile-8a2211.gitlab-pages.socsci.ru.nl/ppm_talk/">Radboud GitLab</a>
+ &middot; <a id="l2" href="/events/2026/1210/ppm-over-ppa/backup/">backup on alexzalen.com</a></p>
+</main>
+<script>
+(function(){
+ var MAIN='https://ppa-talk-mobile-8a2211.gitlab-pages.socsci.ru.nl/ppm_talk/', BACKUP='/events/2026/1210/ppm-over-ppa/backup/', WAIT=4000;
+ var tail=location.search+location.hash, done=false, st=document.getElementById('st');
+ document.getElementById('l1').href=MAIN+tail; document.getElementById('l2').href=BACKUP+tail;
+ function go(ok){
+  if(done)return;done=true;clearTimeout(timer);
+  st.textContent=ok?'Opening the slides on Radboud GitLab…':'Radboud GitLab does not answer: opening the backup copy…';
+  location.replace((ok?MAIN:BACKUP)+tail);
+ }
+ var timer=setTimeout(function(){go(false);},WAIT);
+ var s=document.createElement('script');
+ s.src=MAIN+'alive.js?t='+Date.now();
+ s.onload=function(){go(window.__ppmAlive===1);};
+ s.onerror=function(){go(false);};
+ document.head.appendChild(s);
+})();
+</script>
+<noscript><p style="margin:120px 18px">Slides: <a href="https://ppa-talk-mobile-8a2211.gitlab-pages.socsci.ru.nl/ppm_talk/">Radboud GitLab</a> &middot; <a href="/events/2026/1210/ppm-over-ppa/backup/">backup</a></p></noscript>
+</body></html>
