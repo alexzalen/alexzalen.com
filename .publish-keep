@@ -1,0 +1,8 @@
+# Paths the website publish (publish_site.sh, rsync --exclude-from) must leave alone. Written by
+# ppa_present_261105/shortlinks/shortlinks.py; do not edit by hand.
+/.publish-keep
+/.shortlinks
+/404.html
+/ppm/
+/events/
+/p/
