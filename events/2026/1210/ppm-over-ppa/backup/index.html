@@ -4137,7 +4137,7 @@ body.pv #np .hd{display:none}
  window.addEventListener('resize',fit);window.addEventListener('hashchange',fromHash);
  try{chan=new BroadcastChannel('ppa-talk:'+location.pathname);chan.onmessage=function(e){recv(e.data);};}catch(e){chan=null;}
  window.addEventListener('message',function(e){recv(e.data);});
- fit();if(/presenter/.test(location.search)){fromHash();}else{show(0,true);try{history.replaceState(null,'',location.pathname+location.search+'#1');}catch(e){}}booting=false; /* #4662: always start at the title slide */
+ fit();fromHash();booting=false;
  send({kind:'hello',born:born});
 })();
 </script>
