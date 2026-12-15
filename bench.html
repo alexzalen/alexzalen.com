@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Brain speed test</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<!-- bench.html (2026-11-23): opened once by hand in a real browser (Safari first). It loads the site in a same-origin frame once per drawing
+     method (index.html?r=<name>, see brain.js RSW), turns the brain at the same steady speed in each (__brain.benchSpin: every frame drawn, as
+     while dragging), measures inside the frame, and shows one table. Nothing is sent anywhere; the results stay on this page (copy them by hand).
+     URL options for tests: ?auto (start at once), ?secs=N (seconds measured per method), ?only=a,b (method keys). -->
+<style>
+:root { --bg: #808080; --box: rgba(141,96,147,.96); --line: #470055; --fg: #fff; --dim: rgba(255,255,255,.78); --good: #c9f5c1; --ok: #ffe7a3; --slow: #ffb3b3; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #3a3a3a; } }
+:root[data-theme="dark"] { --bg: #3a3a3a; }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--fg); font: 14px/1.45 "Helvetica Neue", Helvetica, Arial, sans-serif; -webkit-text-size-adjust: 100%; }
+body { min-height: 100vh; padding: 16px; }
+.box { background: var(--box); border: 1px solid var(--line); border-radius: 6px; padding: 12px 14px; max-width: 760px; margin: 0 auto 12px; }
+h1 { font-size: 18px; margin: 0 0 6px; font-weight: 700; }
+p { margin: 6px 0; }
+.dim { color: var(--dim); font-size: 13px; }
+button { font: inherit; font-weight: 700; color: var(--line); background: #fff; border: 1px solid var(--line); border-radius: 5px; padding: 6px 14px; cursor: pointer; }
+button:disabled { opacity: .5; cursor: default; }
+button:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; margin-top: 6px; }
+th, td { text-align: right; padding: 4px 6px; border-bottom: 1px solid rgba(255,255,255,.25); vertical-align: top; }
+th:first-child, td:first-child { text-align: left; }
+th { font-size: 12px; font-weight: 700; color: var(--dim); }
+td.m b { display: block; }
+td.m span { display: block; font-size: 12px; color: var(--dim); }
+.v { display: inline-block; min-width: 44px; text-align: center; border-radius: 4px; padding: 0 5px; font-weight: 700; color: #2b0033; }
+.v.good { background: var(--good); } .v.ok { background: var(--ok); } .v.slow { background: var(--slow); } .v.err { background: #ddd; }
+textarea { width: 100%; min-height: 150px; font: 12px/1.4 "Helvetica Neue", Helvetica, Arial, sans-serif; font-variant-numeric: tabular-nums; border: 1px solid var(--line); border-radius: 5px; padding: 6px; color: #2b0033; background: #fff; }
+#frame { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; z-index: 1; background: var(--bg); }
+#status { position: fixed; left: 8px; right: 8px; bottom: 8px; z-index: 2; max-width: 520px; margin: 0; pointer-events: none; font-variant-numeric: tabular-nums; }
+.bar { height: 4px; background: rgba(255,255,255,.3); border-radius: 2px; margin-top: 6px; overflow: hidden; }
+.bar i { display: block; height: 100%; width: 0; background: #fff; }
+@media (max-width: 480px) { body { padding: 16px; } th, td { padding: 4px 3px; } .hide-s { display: none; } }
+</style>
+</head>
+<body>
+<div class="box" id="intro">
+  <h1>Brain speed test</h1>
+  <p>This page shows the site once for each way of drawing the brain. Each one turns the brain at the same speed for a few seconds, as if you were dragging it. Then you get one table, best first.</p>
+  <p class="dim">It takes about <span id="eta">2</span> minutes. Please do not touch the page or switch tabs while it runs, and keep this window in front. Nothing leaves this page.</p>
+  <p><button id="go" type="button">Start</button></p>
+</div>
+<div class="box" id="out" hidden>
+  <h1>Results</h1>
+  <p class="dim" id="meta"></p>
+  <table>
+    <thead><tr><th>Method</th><th>Drawn fps</th><th>Draw ms<br>middle</th><th class="hide-s">Draw ms<br>slow 10%</th><th class="hide-s">Screen fps</th><th>Verdict</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <p class="dim"><b>Drawn fps</b>: brain pictures per second. <b>Draw ms</b>: time for one picture on the page (middle and slowest 10%). <b>Screen fps</b>: frames the browser gave the page. Good = at least 55 fps and the slow 10% under 12 ms; ok = at least 40 fps; slow = below that.</p>
+  <p><button id="copy" type="button">Copy results</button> <button id="again" type="button">Run again</button> <span id="copied" class="dim"></span></p>
+  <textarea id="txt" readonly aria-label="Results as text"></textarea>
+</div>
+<div class="box" id="status" hidden><b id="st1"></b><div class="dim" id="st2"></div><div class="bar"><i id="pb"></i></div></div>
+<script>
+(() => {
+  'use strict';
+  // key, URL query for index.html, label, what it is (one line)
+  const ALL = [
+    ['original', '', 'original', 'today\'s site: one fillText per letter'],
+    ['webgl', 'r=webgl', 'webgl', 'letters drawn by the graphics chip in one go'],
+    ['tint', 'r=tint', 'tint', '2D, letters in rows, coloured afterwards'],
+    ['batch2d', 'r=batch2d', 'batch2d', '2D, one call per row and colour, unchanged frames skipped'],
+    ['runs', 'r=runs', 'runs', '2D, one call per row and colour'],
+    ['cpu-blit', 'r=cpu-blit', 'cpu-blit', 'pixels built in JavaScript, one upload'],
+    ['cpu-blit-cpu', 'r=cpu-blit&cpu', 'cpu-blit + cpu', 'the same, on a processor canvas'],
+    ['offscreen', 'r=offscreen', 'offscreen', 'today\'s drawing, moved to a worker thread'],
+    ['cpu', 'cpu', 'cpu', 'today\'s drawing on a processor canvas'],
+    ['atlas', 'atlas', 'atlas', 'letters copied from a pre-drawn sheet'],
+    ['original-box', '', 'original + tech box', 'today\'s site with the technical info box open', true],
+    ['webgl-box', 'r=webgl', 'webgl + tech box', 'webgl with the technical info box open', true],
+    ['noglow', 'noglow', 'no glow', 'today\'s site without the glow layer behind the letters'],
+    ['gpu-raster', 'geo=gpu', 'gpu raster', 'the 3D shape worked out by the graphics chip, letters as today'],
+    ['webgl-gpu', 'r=webgl&geo=gpu', 'webgl + gpu raster', 'both: shape and letters on the graphics chip']
+  ];
+  const WHERE = ['original', 'noglow', 'gpu-raster', 'webgl', 'webgl-gpu'];   // ?where: the short run that shows where a frame's time goes
+  const sp = new URLSearchParams(location.search);
+  const SECS = Math.max(1, Math.min(30, +sp.get('secs') || 6)), ONLY = sp.has('where') ? WHERE : (sp.get('only') || '').split(',').filter(Boolean);
+  const LIST = ONLY.length ? ALL.filter(m => ONLY.includes(m[0])) : ALL;
+  const $ = id => document.getElementById(id);
+  $('eta').textContent = Math.max(1, Math.round(LIST.length * (SECS + 4) / 60));
+  const sleep = ms => new Promise(r => setTimeout(r, ms));
+  const q = (a, p) => { if (!a.length) return NaN; const s = a.slice().sort((x, y) => x - y); return s[Math.min(s.length - 1, Math.floor(s.length * p))]; };
+  const r1 = x => (isFinite(x) ? Math.round(x * 10) / 10 : NaN);
+  const fmt = x => (isFinite(x) ? (Math.round(x * 10) / 10).toFixed(1) : '–');
+  let results = [], running = false, hz = NaN, jsMs = NaN;
+  function jsTest() { const t = performance.now(), a = new Float32Array(1 << 16); let s = 0; for (let r = 0; r < 300; r++) for (let i = 0; i < a.length; i++) { a[i] = a[i] * 0.5 + i * 0.25; s += a[i]; } return performance.now() - t + (s > 0 ? 0 : 1e-9); }   // the same loop as __brain.jsSpeed: pure JavaScript speed
+
+  function screenHz() {   // this page's own frame rate before the runs (the screen's refresh, roughly)
+    return new Promise(res => { const g = []; let last = 0; const t0 = performance.now();
+      const f = t => { if (last) g.push(t - last); last = t; if (performance.now() - t0 < 1000) requestAnimationFrame(f); else res(1000 / q(g, 0.1)); }; requestAnimationFrame(f); });
+  }
+  function status(a, b, frac) { $('status').hidden = false; $('st1').textContent = a; $('st2').textContent = b || ''; $('pb').style.width = Math.round(frac * 100) + '%'; }
+
+  async function runOne(m, i) {
+    const [key, query, label, what, box] = m;
+    const fr = document.createElement('iframe'); fr.id = 'frame'; fr.title = 'site under test: ' + label;
+    const loaded = new Promise(r => fr.addEventListener('load', r, { once: true }));
+    fr.src = 'index.html' + (query ? '?' + query : '');
+    document.body.appendChild(fr);
+    const base = (i) / LIST.length, step = 1 / LIST.length;
+    status(`${i + 1} of ${LIST.length}: ${label}`, 'loading', base);
+    const out = { key, label, what, box: !!box };
+    try {
+      await loaded;
+      const w = fr.contentWindow; let B = null;
+      for (let t = 0; t < 200 && !(B = w.__brain, B && B.ready); t++) await sleep(100);   // up to 20 s
+      if (!B || !B.ready) throw new Error('the brain did not load');
+      await sleep(700);
+      if (box) {   // open the technical info box as a mouse hover would
+        const s = w.document.getElementById('made'); if (s) s.dispatchEvent(new w.PointerEvent('pointerenter', { pointerType: 'mouse', bubbles: false }));
+        await sleep(400); const v = w.document.getElementById('verpop'); out.boxOpen = !!(v && !v.hidden);
+      }
+      if (B.glitchSchedule) B.glitchSchedule(null);
+      B.benchSpin(60, 12);   // 60 degrees a second, a slow nod: every frame drawn, as while dragging
+      status(`${i + 1} of ${LIST.length}: ${label}`, 'warming up', base + step * 0.15);
+      await sleep(1200);
+      // measure: the frame's own animation frames (gaps), and the brain's own render() times
+      const gaps = [], draws = []; let last = 0, live = true;
+      const loop = t => { if (!live) return; if (last) gaps.push(t - last); last = t; w.requestAnimationFrame(loop); };
+      w.requestAnimationFrame(loop);
+      if (B.phases) B.phases();   // reset the phase sums
+      const off0 = B.offStats && B.offStats(), n0 = B.renders(), t0 = performance.now(); let nPrev = n0;
+      while (performance.now() - t0 < SECS * 1000) {
+        await sleep(250);
+        const n = B.renders(), ft = B.frameTimes(), k = Math.min(n - nPrev, ft.length); nPrev = n;
+        for (let j = ft.length - k; j < ft.length; j++) draws.push(ft[j]);
+        status(`${i + 1} of ${LIST.length}: ${label}`, `measuring · ${Math.ceil(SECS - (performance.now() - t0) / 1000)} s`, base + step * (0.3 + 0.7 * Math.min(1, (performance.now() - t0) / (SECS * 1000))));
+      }
+      const dt = (performance.now() - t0) / 1000; live = false; B.benchSpin(0);
+      out.fps = (B.renders() - n0) / dt; out.screen = 1000 / q(gaps, 0.5); out.ms = q(draws, 0.5); out.p90 = q(draws, 0.9); out.n = draws.length;
+      if (B.phases) { const ph = B.phases(); out.ph = ph; out.js = B.jsSpeed ? B.jsSpeed() : NaN; }
+      const info = B.renderer ? B.renderer() : {}; out.info = info; const notes = [];
+      if (key.startsWith('gpu') || key === 'webgl-gpu') notes.push(out.ph && out.ph.gpuRaster === 'on' ? 'gpu raster on' : 'gpu raster NOT available: JS ran');
+      if (key.startsWith('webgl') && !info.webgl) notes.push('WebGL not usable here: the normal 2D drawing ran instead');
+      if (key === 'offscreen') { if (!info.offscreen) notes.push('no OffscreenCanvas worker here: normal drawing ran'); else { const o = B.offStats(); const sent = o.sent - (off0 ? off0.sent : 0), dr = o.dropped - (off0 ? off0.dropped : 0); out.workerFps = (sent - dr) / dt; notes.push(`worker shows ${fmt(out.workerFps)} pictures/s, worker draw ${fmt(o.workerMs)} ms (its time is not in Draw ms)`); out.fps = Math.min(out.fps, out.workerFps); } }
+      if (box) notes.push(out.boxOpen ? 'box open' : 'box did not open');
+      if (key.startsWith('webgl') && info.webgl && B.glr) { const g = B.glr(); notes.push(`WebGL ${g.webgl2 ? 2 : 1}, ${g.glCalls} GL calls a frame`); }
+      out.note = notes.join('; ');
+    } catch (e) { out.err = String(e && e.message || e); }
+    fr.remove(); await sleep(300);
+    return out;
+  }
+  const phText = r => r.ph ? `where the ms go: shape ${fmt(r.ph.project)} · raster ${fmt(r.ph.raster)} · cells ${fmt(r.ph.cells)} · letters ${fmt(r.ph.draw)} · labels ${fmt(r.ph.labels)} · glow ${fmt(r.ph.glow)} · JavaScript test ${fmt(r.js)} ms` : '';
+  function verdict(r) { if (r.err || !isFinite(r.fps)) return 'err'; if (r.fps >= 55 && r.p90 < 12) return 'good'; if (r.fps >= 40) return 'ok'; return 'slow'; }
+  const VT = { good: 'good', ok: 'ok', slow: 'slow', err: 'error' };
+  function show() {
+    const R = results.slice().sort((a, b) => (b.err ? -1 : 0) - (a.err ? -1 : 0) || (b.fps || 0) - (a.fps || 0) || (a.ms || 0) - (b.ms || 0));
+    const tb = $('rows'); tb.textContent = '';
+    for (const r of R) {
+      const tr = document.createElement('tr'), v = verdict(r);
+      const td = (t, c) => { const d = document.createElement('td'); if (c) d.className = c; d.textContent = t; tr.appendChild(d); return d; };
+      const m = td('', 'm'); const b = document.createElement('b'); b.textContent = r.label; const s = document.createElement('span'); s.textContent = r.err ? r.err : r.what + (r.note ? ' (' + r.note + ')' : ''); m.append(b, s);
+      td(fmt(r.fps)); td(fmt(r.ms)); td(fmt(r.p90), 'hide-s'); td(fmt(r.screen), 'hide-s');
+      const vd = td(''); const sp_ = document.createElement('span'); sp_.className = 'v ' + v; sp_.textContent = VT[v]; vd.appendChild(sp_);
+      tb.appendChild(tr);
+      if (r.ph) { const tr2 = document.createElement('tr'), d = document.createElement('td'); d.colSpan = 6; d.className = 'dim ph'; d.textContent = phText(r); tr2.appendChild(d); tb.appendChild(tr2); }
+    }
+    const meta = `${new Date().toISOString().slice(0, 16).replace('T', ' ')} UTC · window ${innerWidth}×${innerHeight} · pixel ratio ${devicePixelRatio} · this page ran at about ${Math.round(hz)} fps before the test · ${SECS} s per method · JavaScript test on this page ${fmt(jsMs)} ms (a Mac with Chrome or a normal Safari: about 15 to 25)`;
+    $('meta').textContent = meta;
+    const pad = (s, n) => (String(s) + ' '.repeat(n)).slice(0, n);
+    const lines = ['Brain speed test (bench.html)', meta, navigator.userAgent, '',
+      'method | drawn fps | draw ms middle | draw ms slow 10% | screen fps | verdict | notes'];
+    for (const r of R) { lines.push([r.label, fmt(r.fps), fmt(r.ms), fmt(r.p90), fmt(r.screen), VT[verdict(r)], r.err || r.note || ''].join(' | ')); if (r.ph) lines.push('   ' + phText(r)); }
+    $('txt').value = lines.join('\n');
+    $('out').hidden = false; $('intro').hidden = true; $('status').hidden = true;
+    window.__benchResults = R.map(r => ({ key: r.key, label: r.label, fps: r1(r.fps), ms: r1(r.ms), p90: r1(r.p90), screen: r1(r.screen), verdict: verdict(r), note: r.note || '', err: r.err || '' }));
+  }
+  async function start() {
+    if (running) return; running = true; results = []; $('go').disabled = true; $('out').hidden = true; $('intro').hidden = true;
+    status('Measuring this screen', '', 0); hz = await screenHz(); jsTest(); jsMs = jsTest();
+    for (let i = 0; i < LIST.length; i++) results.push(await runOne(LIST[i], i));
+    running = false; $('go').disabled = false; show(); window.__benchDone = true;
+  }
+  $('go').addEventListener('click', start);
+  $('again').addEventListener('click', start);
+  $('copy').addEventListener('click', async () => {
+    const t = $('txt'); let ok = false;
+    try { await navigator.clipboard.writeText(t.value); ok = true; } catch (e) { try { t.focus(); t.select(); ok = document.execCommand('copy'); } catch (e2) {} }
+    $('copied').textContent = ok ? 'copied' : 'select the text below and copy it';
+  });
+  if (sp.has('auto')) start();
+})();
+</script>
+</body>
+</html>

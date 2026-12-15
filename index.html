@@ -14,6 +14,19 @@
 </head>
 <body>
 <div id="ctl" role="group" aria-label="Display"><label>tone <input id="tone" type="range" min="0" max="255" value="128" aria-label="Background tone, dark to light"></label><div id="depth" role="radiogroup" aria-labelledby="depthlbl"><span id="depthlbl">depth</span><span class="seg"><button type="button" role="radio" id="d3" data-t="1" aria-checked="true" tabindex="0">3D</button><button type="button" role="radio" id="dc" data-t="0" aria-checked="false" tabindex="-1">contour</button></span></div><output id="rgb" for="tone">bg 128 128 128</output><button type="button" id="reset" aria-label="Reset tone, depth and colours to defaults" aria-disabled="true">reset</button><div id="pal" role="radiogroup" aria-label="Depth colours"></div><button type="button" id="more" aria-expanded="false" aria-controls="col" aria-label="More colour controls">colour</button><div id="col" role="group" aria-label="Colour" hidden><label class="opp"><span id="yblbl">yellow—blue</span> <input id="hyb" type="range" min="-100" max="100" step="1" value="-45" aria-label="Depth colour, yellow to blue"></label><label class="opp"><span id="grlbl">green—red</span> <input id="hgr" type="range" min="-100" max="100" step="1" value="-59" aria-label="Depth colour, green to red"></label><div id="bands" role="radiogroup" aria-labelledby="bandslbl"><span id="bandslbl">bands</span><span class="seg"><button type="button" role="radio" id="bsoft" data-b="0" aria-checked="true" tabindex="0">soft</button><button type="button" role="radio" id="bstep" data-b="100" aria-checked="false" tabindex="-1">stepped</button></span></div></div></div>
+<!-- the family menu (Alex, 2026-12-02): right of the brain, under the controls (brain.js places it, links.js sets its links).
+     Each family page has ONE address, without a language prefix: its text is Russian or English (since 0.03d with the site's language list;
+     family.js). It exists in those two only, so links.js adds "(… Russian and English only)" in the page's language (fam.only) to every link
+     here when the main page is in any other language.
+     Since Alex #2789 (2026-12-04) ONE entry: "Family tree" as a small label (.kick, the key fam.tree) over the link "Eduard Zalensky" and the
+     line "Pskov zemstvo doctor, 1860–1929". The "Family tree · coming soon" entry is gone; /tree/ stays in the code, UNLISTED (no link anywhere,
+     its URL reserved). To list it later: a second <li> with <a id="famtree" href="tree/"><span data-i18n="…">…</span></a> (the name in a span of
+     its own, so the language note links.js adds after it survives a language switch), and famtree: 'tree/' back in links.js FAM. -->
+<nav id="fam" aria-label="Family" data-i18n-attr="aria-label:fam.nav">
+  <ul>
+    <li class="fam-z"><span class="kick"><span data-i18n="fam.tree">Family tree</span><span class="sr-only">:</span></span> <a id="famz" href="eduard/"><span data-i18n="fam.ez">Eduard Zalensky</span><span class="mk" hidden></span></a> <span class="sub" data-i18n="fam.ezs">Pskov zemstvo doctor, 1860–1929</span></li>
+  </ul>
+</nav>
 <main>
   <div id="stage">
     <div id="scene">
@@ -25,24 +38,31 @@
     <p id="hint"><svg width="34" height="16" viewBox="0 0 34 16" aria-hidden="true"><path d="M8 11.5Q17 4 26 11.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M2 14.5L6.2 6.8L11.4 13Z M32 14.5L27.8 6.8L22.6 13Z" fill="currentColor"/></svg> <span data-i18n="hint">drag to rotate</span></p>
   </div>
   <div id="id">
-    <button id="sig" type="button" aria-pressed="false" aria-label="Alex Zalen, they/them" title="show/hide bio around the brain" data-i18n-attr="title:sig.title"><span id="nm">Alex Zalen</span> <span class="pr">they/them</span></button>
-    <p id="contact" hidden><span data-i18n="contact">contact:</span> <a href="mailto:alex.zalen@ru.nl" aria-label="alex.zalen@ru.nl"><span id="ct">alex.zalen@ru.nl</span></a></p>
+    <!-- pronouns (Alex #2615, 2026-12-03): three sets, same three slots: English they/them/their, Dutch die/hen/hun, Russian они/их/им. i18n.js
+         (PRON, PRON_REF, pronApply) puts the page language's set in .pr; languages without their own set show one of the three plus its
+         language in .pn, e.g. "die/hen/hun (Niederländisch)"; it also writes the button's aria-label and the bio's first line (#biopron). -->
+    <button id="sig" type="button" aria-pressed="false" aria-label="Alex Zalen, pronouns: they/them/their" title="show/hide bio around the brain" data-i18n-attr="title:sig.title"><span id="nm">Alex Zalen</span> <span class="pr" lang="en">they/them/their</span> <span class="pn" hidden></span></button>
+    <!-- contact (Alex #2787, 2026-12-04): BOTH addresses, each with its label in the page language (contact.uni, contact.priv); plain mailto links.
+         The two pairs sit one below the other, centred (Alex #3716). No "contact:" prefix (screen readers read "contact: Radboud University:" twice-coloned, reviewer 2026-12-05);
+         no space between label and address in the markup: .cl adds it, except after the full-width colon in Chinese. -->
+    <p id="contact" hidden><span class="ce"><span class="cl" data-i18n="contact.uni">Radboud University:</span><a href="mailto:alex.zalen@ru.nl" aria-label="alex.zalen@ru.nl"><span id="ct">alex.zalen@ru.nl</span></a></span> <span class="ce"><span class="cl" data-i18n="contact.priv">Private:</span><a href="mailto:alex.zalen@icloud.com" aria-label="alex.zalen@icloud.com"><span id="ct2">alex.zalen@icloud.com</span></a></span></p>
     <ul id="bio" class="sr-only" aria-label="About Alex Zalen" data-i18n-attr="aria-label:bio.aria">
-      <li>Alex Zalen (they/them)</li>
+      <li id="biopron">Alex Zalen, pronouns: they/them/their</li>
       <li data-i18n="bio.msc">Second-year master's student, Cognitive Neuroscience, Donders Institute, Radboud University.</li>
       <li data-i18n="bio.bg">Background: BA Philosophy of a Specific Discipline (Psychology), Erasmus University Rotterdam; BSc Psychology, Erasmus University Rotterdam; Computer Security Engineer, Saint Petersburg Electrotechnical University, Russia</li>
       <li data-i18n="bio.intern">Currently interning in the lab of Prof. Marius Peelen (Visual Cognitive Neuroscience) at the Donders Centre for Cognition (DCC), on a project about the parahippocampal place area (PPA).</li>
-      <li><span data-i18n="bio.contact">Contact:</span> <a href="mailto:alex.zalen@ru.nl">alex.zalen@ru.nl</a></li>
+      <li><span class="cl" data-i18n="contact.uni">Radboud University:</span> <a href="mailto:alex.zalen@ru.nl">alex.zalen@ru.nl</a>; <span class="cl" data-i18n="contact.priv">Private:</span> <a href="mailto:alex.zalen@icloud.com">alex.zalen@icloud.com</a></li>
     </ul>
   </div>
 </main>
 <footer>
-  <span id="made" tabindex="0" aria-describedby="verpop" data-i18n="foot.made">made with Claude</span>
+  <span id="made" tabindex="0" aria-describedby="verpop"><span class="ft-l" data-i18n="foot.tech">technical info</span><span class="ft-s" data-i18n="foot.techs">tech info</span></span>
   <div id="verpop" hidden></div>
-  <a href="credits.html" data-i18n="foot.credits">credits</a>
+  <a href="credits.html" id="crd"><span class="nw"><span data-i18n="foot.credits">credits</span> ·</span> <span class="nw" data-i18n="foot.made">made with Claude</span></a>
 </footer>
 <noscript><p class="ns">This page needs JavaScript to draw the brain.</p></noscript>
 <script src="links.js"></script>
 <script src="brain.js"></script>
+<script src="perf.js"></script>
 </body>
 </html>

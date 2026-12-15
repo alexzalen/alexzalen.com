@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en" data-scheme>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title data-en="Family tree (in preparation)" data-ru="Семейное древо (готовится)">Family tree · Семейное древо</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://alexzalen.com/tree/">
+<link rel="icon" href="data:,">
+<script src="../tone.js"></script>
+<script src="../version.js"></script>
+<script src="../i18n.js"></script>
+<script src="../family.js"></script>
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../family.css">
+</head>
+<body class="fp">
+<!-- Permanent address (Alex, 2026-12-02): https://alexzalen.com/tree/ is the one URL of this page, in both languages (no language folder).
+     Never rename or move this folder. /ru/tree/ (version 0.03) only redirects here (?lang=ru).
+     The site's design and the language rule as on /eduard/ (version 0.03d, Alex #2785; see the comment there): English first, then Russian, marked
+     data-l + lang + dir; family.js shows one.
+     UNLISTED since 0.03d (Alex #2789, 2026-12-04): the menus no longer show "Family tree · coming soon"; nothing links here, the URL stays reserved.
+     A placeholder until Alex activates the family tree: then this page gets the tree, the menus get a link to it (index.html #fam says how), and
+     the noindex line goes. -->
+<div class="page">
+  <header class="fp-top">
+    <p class="fp-back" data-i18n-html="credits.back"><a href="../">&larr; back</a></p>
+    <!-- the family menu of the main page (index.html #fam), the same entry. This page is UNLISTED (Alex #2789, 2026-12-04): no link anywhere
+         points here (the menus have no tree entry any more); the address stays reserved. -->
+    <nav id="fam" aria-label="Family" data-i18n-attr="aria-label:fam.nav">
+      <ul>
+        <li class="fam-z"><span class="kick"><span data-i18n="fam.tree">Family tree</span><span class="sr-only">:</span></span> <a id="famz" href="../eduard/"><span data-i18n="fam.ez">Eduard Zalensky</span><span class="mk" hidden></span></a> <span class="sub" data-i18n="fam.ezs">Pskov zemstvo doctor, 1860–1929</span></li>
+      </ul>
+    </nav>
+  </header>
+  <p class="fp-only" data-i18n="fam.pageonly">This page exists only in Russian and English.</p>
+  <main>
+    <div data-l="en" lang="en" dir="ltr">
+      <h1>Family tree</h1>
+      <p class="fp-sub">This page is in preparation.</p>
+    </div>
+    <div data-l="ru" lang="ru" dir="ltr">
+      <h1>Семейное древо</h1>
+      <p class="fp-sub">Эта страница готовится.</p>
+    </div>
+  </main>
+</div>
+<footer>
+  <span id="made" tabindex="0" aria-describedby="verpop"><span class="ft-l" data-i18n="foot.tech">technical info</span><span class="ft-s" data-i18n="foot.techs">tech info</span></span>
+  <div id="verpop" hidden></div>
+  <a href="../credits.html" id="crd"><span class="nw"><span data-i18n="foot.credits">credits</span> ·</span> <span class="nw" data-i18n="foot.made">made with Claude</span></a>
+</footer>
+</body>
+</html>

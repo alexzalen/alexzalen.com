@@ -1,0 +1,5 @@
+pin3d/hand.glb: a young woman's right hand and forearm, made with the MakeHuman base mesh and default skeleton via MPFB2 2.0.18
+(Blender add-on, https://github.com/makehumancommunity/mpfb2), exported with the Khronos glTF Blender I/O. MPFB2's LICENSE.md states that
+its assets (base mesh, skeleton, targets) are released under CC0 1.0 Universal (public domain dedication):
+https://creativecommons.org/publicdomain/zero/1.0/
+No attribution is required; credits.html names the source as a courtesy. Used unchanged here (pinhand.js poses it in the browser).
