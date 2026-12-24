@@ -1,6 +1,98 @@
 {
  "about": "Permanent, versioned documents of alexzalen.com (Alex Zalen, #6011/#6013, 2026-12-14). Every published version of a document keeps its own address and stays byte-identical forever; a change is a new version. Released entries are never edited or removed: tools/docversions/docversions.py guard refuses such a publish. See tools/docversions/README.md in the source repository.",
  "base": "https://alexzalen.com/",
+ "elsewhere": [
+  {
+   "page": "eduard",
+   "lang": "ru",
+   "work": "zemstvo-doctor-1908",
+   "row_name": "По-английски: перевод и пересказ",
+   "row_desc": "На английской странице: полный перевод с примечаниями и пересказ.",
+   "href": "./?lang=en#w1908",
+   "hreflang": "en"
+  },
+  {
+   "page": "eduard",
+   "lang": "en",
+   "work": "zemstvo-doctor-1908",
+   "row_name": "In Russian: the original scan and three texts",
+   "row_desc": "On the Russian page: the old spelling, the modern text with notes, a retelling.",
+   "href": "./?lang=ru#t1908",
+   "hreflang": "ru"
+  },
+  {
+   "page": "eduard",
+   "lang": "ru",
+   "work": "cholera-1908",
+   "row_name": "По-английски: перевод и пересказ",
+   "row_desc": "На английской странице: полный перевод с примечаниями и пересказ.",
+   "href": "./?lang=en#w1908c",
+   "hreflang": "en"
+  },
+  {
+   "page": "eduard",
+   "lang": "en",
+   "work": "cholera-1908",
+   "row_name": "In Russian: the original scan and three texts",
+   "row_desc": "On the Russian page: the old spelling, the modern text with notes, a retelling.",
+   "href": "./?lang=ru#t1908c",
+   "hreflang": "ru"
+  },
+  {
+   "page": "eduard",
+   "lang": "ru",
+   "work": "syphilis-1927",
+   "row_name": "По-английски: перевод и пересказ",
+   "row_desc": "На английской странице: полный перевод с примечаниями и пересказ.",
+   "href": "./?lang=en#w1927s",
+   "hreflang": "en"
+  },
+  {
+   "page": "eduard",
+   "lang": "en",
+   "work": "syphilis-1927",
+   "row_name": "In Russian: the original scan and three texts",
+   "row_desc": "On the Russian page: the old spelling, the modern text with notes, a retelling.",
+   "href": "./?lang=ru#t1927s",
+   "hreflang": "ru"
+  },
+  {
+   "page": "eduard",
+   "lang": "ru",
+   "work": "influenza-1927",
+   "row_name": "По-английски: перевод и пересказ",
+   "row_desc": "На английской странице: полный перевод с примечаниями и пересказ.",
+   "href": "./?lang=en#w1927i",
+   "hreflang": "en"
+  },
+  {
+   "page": "eduard",
+   "lang": "en",
+   "work": "influenza-1927",
+   "row_name": "In Russian: the original scan and three texts",
+   "row_desc": "On the Russian page: the old spelling, the modern text with notes, a retelling.",
+   "href": "./?lang=ru#t1927i",
+   "hreflang": "ru"
+  },
+  {
+   "page": "eduard",
+   "lang": "ru",
+   "work": "village-songs-1912",
+   "row_name": "По-английски: перевод, четыре версии песен, пересказ, взгляды автора",
+   "row_desc": "На английской странице: все песни ритмичными стихами с подстрочником и ещё три книги.",
+   "href": "./?lang=en#w1912",
+   "hreflang": "en"
+  },
+  {
+   "page": "eduard",
+   "lang": "en",
+   "work": "village-songs-1912",
+   "row_name": "In Russian: the original scan and four texts",
+   "row_desc": "On the Russian page: the old spelling, the modern text with notes, a retelling, the author’s views.",
+   "href": "./?lang=ru#t1912",
+   "hreflang": "ru"
+  }
+ ],
  "docs": [
   {
    "slug": "zemstvo-doctor-1908-original",
@@ -10,6 +102,8 @@
    "work": "«Из записок земского врача» (1908)",
    "link_text": "Оригинал: скан книги 1908 года",
    "desc": "Печатная книга в орфографии того времени (до 1918 года): обложка, затем по две страницы книги на каждой странице PDF. Скан из электронной библиотеки «Псковиана» Псковской областной универсальной научной библиотеки.",
+   "row_name": "Скан оригинала",
+   "row_desc": "Печатная книга 1908 года, по две страницы на листе.",
    "versions": [
     {
      "v": 1,
@@ -54,6 +148,8 @@
    "work": "«Из записок земского врача» (1908)",
    "link_text": "Полный текст в орфографии оригинала",
    "desc": "Вся книга, набранная по скану, в дореформенной орфографии; номера страниц оригинала в квадратных скобках.",
+   "row_name": "Текст в орфографии 1908 года",
+   "row_desc": "Вся книга, набранная по скану, с номерами страниц оригинала.",
    "versions": [
     {
      "v": 1,
@@ -98,6 +194,9 @@
    "work": "«Из записок земского врача» (1908)",
    "link_text": "Полный текст в современной орфографии, с примечаниями",
    "desc": "Вся книга в современной орфографии, с примечаниями о словах, должностях, мерах, растениях, поверьях и обрядах, словарём народных слов и списком исправленных опечаток.",
+   "row_name": "Современный текст с примечаниями",
+   "row_desc": "Вся книга в современной орфографии, с примечаниями.",
+   "start": true,
    "versions": [
     {
      "v": 1,
@@ -142,6 +241,8 @@
    "work": "«Из записок земского врача» (1908)",
    "link_text": "Пересказ современным языком",
    "desc": "Книга, пересказанная для современного читателя примерно в треть объёма; слова автора и пояснения составителя разделены.",
+   "row_name": "Пересказ",
+   "row_desc": "Книга для современного читателя, примерно в треть объёма.",
    "versions": [
     {
      "v": 1,
@@ -186,6 +287,8 @@
    "work": "From the Notes of a Zemstvo Doctor (1908)",
    "link_text": "English translation with notes",
    "desc": "The whole book in English, with notes and a glossary of folk words.",
+   "row_desc": "The whole book in English, with notes and a glossary of folk words.",
+   "start": true,
    "versions": [
     {
      "v": 1,
@@ -230,6 +333,7 @@
    "work": "From the Notes of a Zemstvo Doctor (1908)",
    "link_text": "Retold in English",
    "desc": "The book retold for today's reader in about a third of its length; the author's words and the editor's explanations are kept apart.",
+   "row_desc": "The book for today’s reader, in about a third of its length.",
    "versions": [
     {
      "v": 1,
@@ -261,6 +365,1248 @@
        "sha256": "26b700ad858eca6adb2c2f8bc0833b9ba7f91dcab4c49eaf182ef804632705ec",
        "bytes": 1176062,
        "pages": 57
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cholera-1908-original",
+   "page": "eduard",
+   "lang": "ru",
+   "file_stem": "zalensky-cholera-1908-original",
+   "work": "«Последний холерный период 1892 и 1894 гг. в Псковской губернии» (1908)",
+   "link_text": "Оригинал: скан брошюры 1908 года",
+   "desc": "Печатная брошюра в орфографии того времени (до 1918 года): библиотечный переплёт, чистые листы и все 23 страницы, по одной странице скана на каждой странице PDF. Скан из электронной библиотеки «Псковиана» Псковской областной универсальной научной библиотеки.",
+   "row_name": "Скан оригинала",
+   "row_desc": "Печатная брошюра 1908 года, страница за страницей.",
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-24",
+     "status": "released",
+     "released": "2026-12-24T14:19:00Z",
+     "changes": "Первая версия на сайте: скан брошюры 1908 года, уменьшенная копия для чтения с экрана; обложка в оформлении Noir (чёрная, с золотой рамкой). Три формата страницы: A4, A5 и reMarkable Paper Pro.",
+     "formats": [
+      {
+       "format": "a4",
+       "source": "docsrc/eduard/zalensky-cholera-1908-original-v1-a4-content.pdf",
+       "file": "eduard/docs/cholera-1908-original/v1/zalensky-cholera-1908-original-v1-a4.pdf",
+       "sha256": "d2d1eacbbc69c1657ec98d8f9418c2ff7ea3c844bee88bfee06c340f0df78421",
+       "bytes": 7962116,
+       "pages": 34
+      },
+      {
+       "format": "a5",
+       "source": "docsrc/eduard/zalensky-cholera-1908-original-v1-a5-content.pdf",
+       "file": "eduard/docs/cholera-1908-original/v1/zalensky-cholera-1908-original-v1-a5.pdf",
+       "sha256": "a63ef388fb64a57221251a84bfc68bf0c9b6c4625c09667c5b90cda96e4d418b",
+       "bytes": 7962433,
+       "pages": 34
+      },
+      {
+       "format": "remarkable-paper-pro",
+       "source": "docsrc/eduard/zalensky-cholera-1908-original-v1-remarkable-paper-pro-content.pdf",
+       "file": "eduard/docs/cholera-1908-original/v1/zalensky-cholera-1908-original-v1-remarkable-paper-pro.pdf",
+       "sha256": "ddef057f7669f21bd65e609206c92f52fa2a0c9df241530b14170183daeb46a7",
+       "bytes": 7962530,
+       "pages": 34
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cholera-1908-text-ru",
+   "page": "eduard",
+   "lang": "ru",
+   "file_stem": "zalensky-cholera-1908-text-ru",
+   "work": "«Последний холерный период 1892 и 1894 гг. в Псковской губернии» (1908)",
+   "link_text": "Полный текст в орфографии оригинала",
+   "desc": "Вся брошюра, набранная по скану, в дореформенной орфографии; номера страниц оригинала в квадратных скобках.",
+   "row_name": "Текст в орфографии 1908 года",
+   "row_desc": "Вся брошюра, набранная по скану, с номерами страниц оригинала.",
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-24",
+     "status": "released",
+     "released": "2026-12-24T14:19:00Z",
+     "changes": "Первая версия на сайте: полный текст в орфографии оригинала; оформление Noir: чёрная обложка с золотой рамкой, заголовки шрифтом Playfair Display, текст шрифтом Literata. Три формата страницы: A4, A5 и reMarkable Paper Pro.",
+     "formats": [
+      {
+       "format": "a4",
+       "source": "docsrc/eduard/zalensky-cholera-1908-text-ru-v1-a4-content.pdf",
+       "file": "eduard/docs/cholera-1908-text-ru/v1/zalensky-cholera-1908-text-ru-v1-a4.pdf",
+       "sha256": "f61d0f8a2278d322ab83f51dc552c44c14335264701499c1590e35d3985bf2f9",
+       "bytes": 687465,
+       "pages": 14
+      },
+      {
+       "format": "a5",
+       "source": "docsrc/eduard/zalensky-cholera-1908-text-ru-v1-a5-content.pdf",
+       "file": "eduard/docs/cholera-1908-text-ru/v1/zalensky-cholera-1908-text-ru-v1-a5.pdf",
+       "sha256": "ed5f22c3e5f0ec775e626e2074cb19140063f6a2b2eec2432671db2524435deb",
+       "bytes": 705986,
+       "pages": 26
+      },
+      {
+       "format": "remarkable-paper-pro",
+       "source": "docsrc/eduard/zalensky-cholera-1908-text-ru-v1-remarkable-paper-pro-content.pdf",
+       "file": "eduard/docs/cholera-1908-text-ru/v1/zalensky-cholera-1908-text-ru-v1-remarkable-paper-pro.pdf",
+       "sha256": "e2bbf3caafb05bb01370b1dca7f24d1d816fccc049155149f6f124b6bd92edca",
+       "bytes": 696171,
+       "pages": 19
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cholera-1908-commented-ru",
+   "page": "eduard",
+   "lang": "ru",
+   "file_stem": "zalensky-cholera-1908-commented-ru",
+   "work": "«Последний холерный период 1892 и 1894 гг. в Псковской губернии» (1908)",
+   "link_text": "Полный текст в современной орфографии, с примечаниями",
+   "desc": "Вся брошюра в современной орфографии, с примечаниями о словах, учреждениях, должностях, событиях и цифрах, таблицей вспышек холеры, списком исправленных опечаток и словарём терминов.",
+   "row_name": "Современный текст с примечаниями",
+   "row_desc": "Вся брошюра в современной орфографии, с примечаниями.",
+   "start": true,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-24",
+     "status": "released",
+     "released": "2026-12-24T14:19:00Z",
+     "changes": "Первая версия на сайте: полный текст в современной орфографии с примечаниями, таблицей вспышек холеры, списком исправленных опечаток и словарём терминов; оформление Noir: чёрная обложка с золотой рамкой, заголовки шрифтом Playfair Display, текст шрифтом Literata. Три формата страницы: A4, A5 и reMarkable Paper Pro.",
+     "formats": [
+      {
+       "format": "a4",
+       "source": "docsrc/eduard/zalensky-cholera-1908-commented-ru-v1-a4-content.pdf",
+       "file": "eduard/docs/cholera-1908-commented-ru/v1/zalensky-cholera-1908-commented-ru-v1-a4.pdf",
+       "sha256": "d30fbcb72bd4c4d9a1cabaa1244c98ec1d4f507da14a2203b1fadd141acccc24",
+       "bytes": 1458619,
+       "pages": 24
+      },
+      {
+       "format": "a5",
+       "source": "docsrc/eduard/zalensky-cholera-1908-commented-ru-v1-a5-content.pdf",
+       "file": "eduard/docs/cholera-1908-commented-ru/v1/zalensky-cholera-1908-commented-ru-v1-a5.pdf",
+       "sha256": "a2b5732376f09dd22f2cbadfb6cb91b77eb055932cc8c18d652a059a26335706",
+       "bytes": 1508769,
+       "pages": 45
+      },
+      {
+       "format": "remarkable-paper-pro",
+       "source": "docsrc/eduard/zalensky-cholera-1908-commented-ru-v1-remarkable-paper-pro-content.pdf",
+       "file": "eduard/docs/cholera-1908-commented-ru/v1/zalensky-cholera-1908-commented-ru-v1-remarkable-paper-pro.pdf",
+       "sha256": "63586b85bdcdd96e6a05fadf3141c3a2a3b30ea9e84b69b3271b90e46ba98dc1",
+       "bytes": 1477620,
+       "pages": 31
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cholera-1908-retold-ru",
+   "page": "eduard",
+   "lang": "ru",
+   "file_stem": "zalensky-cholera-1908-retold-ru",
+   "work": "«Последний холерный период 1892 и 1894 гг. в Псковской губернии» (1908)",
+   "link_text": "Пересказ современным языком",
+   "desc": "Брошюра, пересказанная для современного читателя: события по порядку, длинные перечни сведены в таблицы; слова автора и пояснения составителя разделены.",
+   "row_name": "Пересказ",
+   "row_desc": "Для современного читателя: события по порядку, перечни в таблицах.",
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-24",
+     "status": "released",
+     "released": "2026-12-24T14:19:00Z",
+     "changes": "Первая версия на сайте: пересказ современным языком; оформление Noir: чёрная обложка с золотой рамкой, заголовки шрифтом Playfair Display, текст шрифтом Literata. Три формата страницы: A4, A5 и reMarkable Paper Pro.",
+     "formats": [
+      {
+       "format": "a4",
+       "source": "docsrc/eduard/zalensky-cholera-1908-retold-ru-v1-a4-content.pdf",
+       "file": "eduard/docs/cholera-1908-retold-ru/v1/zalensky-cholera-1908-retold-ru-v1-a4.pdf",
+       "sha256": "aec0c7445344513114176542fdb53d72e07b203c883b98561b706d9423832650",
+       "bytes": 908132,
+       "pages": 12
+      },
+      {
+       "format": "a5",
+       "source": "docsrc/eduard/zalensky-cholera-1908-retold-ru-v1-a5-content.pdf",
+       "file": "eduard/docs/cholera-1908-retold-ru/v1/zalensky-cholera-1908-retold-ru-v1-a5.pdf",
+       "sha256": "71253c192922341fa316db9b7125204a4f50f08afb7342c68673878c0dd921d4",
+       "bytes": 919912,
+       "pages": 21
+      },
+      {
+       "format": "remarkable-paper-pro",
+       "source": "docsrc/eduard/zalensky-cholera-1908-retold-ru-v1-remarkable-paper-pro-content.pdf",
+       "file": "eduard/docs/cholera-1908-retold-ru/v1/zalensky-cholera-1908-retold-ru-v1-remarkable-paper-pro.pdf",
+       "sha256": "c1b2238f4223cc6496601a4c5758b1cc4711675e658a0df2df829a83cf7505fe",
+       "bytes": 911951,
+       "pages": 15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cholera-1908-annotated-en",
+   "page": "eduard",
+   "lang": "en",
+   "file_stem": "zalensky-cholera-1908-annotated-en",
+   "work": "The Last Cholera Period of 1892 and 1894 in Pskov Province (1908)",
+   "link_text": "English translation with notes",
+   "desc": "The whole pamphlet in English, with notes, a table of the cholera outbreaks, a list of the original’s errors and a glossary of Russian terms.",
+   "row_desc": "The whole pamphlet in English, with notes and a glossary of terms.",
+   "start": true,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-24",
+     "status": "released",
+     "released": "2026-12-24T14:19:00Z",
+     "changes": "First version on the site: the complete English translation with notes, a table of the cholera outbreaks, a list of the original’s errors and a glossary; Noir design: black cover with a gold frame, headings in Playfair Display, text in Literata. Three page formats: A4, A5 and reMarkable Paper Pro.",
+     "formats": [
+      {
+       "format": "a4",
+       "source": "docsrc/eduard/zalensky-cholera-1908-annotated-en-v1-a4-content.pdf",
+       "file": "eduard/docs/cholera-1908-annotated-en/v1/zalensky-cholera-1908-annotated-en-v1-a4.pdf",
+       "sha256": "4d11d8cb2d1cecb815594b43a6103b20eedc8632211607241688963d5b84e9dd",
+       "bytes": 1366585,
+       "pages": 22
+      },
+      {
+       "format": "a5",
+       "source": "docsrc/eduard/zalensky-cholera-1908-annotated-en-v1-a5-content.pdf",
+       "file": "eduard/docs/cholera-1908-annotated-en/v1/zalensky-cholera-1908-annotated-en-v1-a5.pdf",
+       "sha256": "59826675ae523680aad6b4aea3784479a475c3ce6a5e1b5f6df4935dc781cae4",
+       "bytes": 1417171,
+       "pages": 42
+      },
+      {
+       "format": "remarkable-paper-pro",
+       "source": "docsrc/eduard/zalensky-cholera-1908-annotated-en-v1-remarkable-paper-pro-content.pdf",
+       "file": "eduard/docs/cholera-1908-annotated-en/v1/zalensky-cholera-1908-annotated-en-v1-remarkable-paper-pro.pdf",
+       "sha256": "6326c55fc0bc377ed92005af0e1db46cd151b8b7887517a79d1497971b4146c0",
+       "bytes": 1386711,
+       "pages": 29
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cholera-1908-retold-en",
+   "page": "eduard",
+   "lang": "en",
+   "file_stem": "zalensky-cholera-1908-retold-en",
+   "work": "The Last Cholera Period of 1892 and 1894 in Pskov Province (1908)",
+   "link_text": "Retold in English",
+   "desc": "The pamphlet retold for today’s reader: events in order, long lists turned into tables; the author’s words and the editor’s explanations are kept apart.",
+   "row_desc": "The pamphlet for today’s reader: events in order, long lists as tables.",
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-24",
+     "status": "released",
+     "released": "2026-12-24T14:19:00Z",
+     "changes": "First version on the site: the pamphlet retold in English; Noir design: black cover with a gold frame, headings in Playfair Display, text in Literata. Three page formats: A4, A5 and reMarkable Paper Pro.",
+     "formats": [
+      {
+       "format": "a4",
+       "source": "docsrc/eduard/zalensky-cholera-1908-retold-en-v1-a4-content.pdf",
+       "file": "eduard/docs/cholera-1908-retold-en/v1/zalensky-cholera-1908-retold-en-v1-a4.pdf",
+       "sha256": "784fdf4dbbf1cd630570804fc9b000dc005683e8144d59d9abaa01d3b07a110a",
+       "bytes": 856272,
+       "pages": 11
+      },
+      {
+       "format": "a5",
+       "source": "docsrc/eduard/zalensky-cholera-1908-retold-en-v1-a5-content.pdf",
+       "file": "eduard/docs/cholera-1908-retold-en/v1/zalensky-cholera-1908-retold-en-v1-a5.pdf",
+       "sha256": "578d8d62b7701dcafefa06755cfe822972ca9bccc9261c3952c7a06ce12468d6",
+       "bytes": 867825,
+       "pages": 20
+      },
+      {
+       "format": "remarkable-paper-pro",
+       "source": "docsrc/eduard/zalensky-cholera-1908-retold-en-v1-remarkable-paper-pro-content.pdf",
+       "file": "eduard/docs/cholera-1908-retold-en/v1/zalensky-cholera-1908-retold-en-v1-remarkable-paper-pro.pdf",
+       "sha256": "28e769ea0afbbc7296db963f855730091363e40fd706f8365a1782c9ea1b9f68",
+       "bytes": 860977,
+       "pages": 15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "syphilis-1927-original",
+   "page": "eduard",
+   "lang": "ru",
+   "file_stem": "zalensky-syphilis-1927-original",
+   "work": "«Сифилис. Популярный очерк» (1927)",
+   "link_text": "Оригинал: скан брошюры 1927 года",
+   "desc": "Печатная брошюра, все 8 страниц, по одной странице скана на каждой странице PDF. Скан из цифровой библиотеки Тартуского университета.",
+   "row_name": "Скан оригинала",
+   "row_desc": "Печатная брошюра 1927 года, страница за страницей.",
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-24",
+     "status": "released",
+     "released": "2026-12-24T14:19:00Z",
+     "changes": "Первая версия на сайте: скан брошюры 1927 года; обложка в оформлении Noir (чёрная, с золотой рамкой). Три формата страницы: A4, A5 и reMarkable Paper Pro.",
+     "formats": [
+      {
+       "format": "a4",
+       "source": "docsrc/eduard/zalensky-syphilis-1927-original-v1-a4-content.pdf",
+       "file": "eduard/docs/syphilis-1927-original/v1/zalensky-syphilis-1927-original-v1-a4.pdf",
+       "sha256": "480f4695197434f4a8623077aab76cfc456d304ce910262a7d69b187587c0221",
+       "bytes": 3275664,
+       "pages": 10
+      },
+      {
+       "format": "a5",
+       "source": "docsrc/eduard/zalensky-syphilis-1927-original-v1-a5-content.pdf",
+       "file": "eduard/docs/syphilis-1927-original/v1/zalensky-syphilis-1927-original-v1-a5.pdf",
+       "sha256": "91f050f4401bc4fcbc503de3e9844d769eafb87f396670362fce37044bc04f7f",
+       "bytes": 3275855,
+       "pages": 10
+      },
+      {
+       "format": "remarkable-paper-pro",
+       "source": "docsrc/eduard/zalensky-syphilis-1927-original-v1-remarkable-paper-pro-content.pdf",
+       "file": "eduard/docs/syphilis-1927-original/v1/zalensky-syphilis-1927-original-v1-remarkable-paper-pro.pdf",
+       "sha256": "bb14dbdb1cacd2bfdc43595af388f4951be9ed81730f57ce02c29362ed93f76c",
+       "bytes": 3276255,
+       "pages": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "syphilis-1927-text-ru",
+   "page": "eduard",
+   "lang": "ru",
+   "file_stem": "zalensky-syphilis-1927-text-ru",
+   "work": "«Сифилис. Популярный очерк» (1927)",
+   "link_text": "Полный текст в орфографии оригинала",
+   "desc": "Вся брошюра, набранная по скану, в старой орфографии, с опечатками оригинала; номера страниц в квадратных скобках.",
+   "row_name": "Текст в орфографии оригинала",
+   "row_desc": "Вся брошюра, набранная по скану, с номерами страниц оригинала.",
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-24",
+     "status": "released",
+     "released": "2026-12-24T14:19:00Z",
+     "changes": "Первая версия на сайте: полный текст в орфографии оригинала; оформление Noir: чёрная обложка с золотой рамкой, заголовки шрифтом Playfair Display, текст шрифтом Literata. Три формата страницы: A4, A5 и reMarkable Paper Pro.",
+     "formats": [
+      {
+       "format": "a4",
+       "source": "docsrc/eduard/zalensky-syphilis-1927-text-ru-v1-a4-content.pdf",
+       "file": "eduard/docs/syphilis-1927-text-ru/v1/zalensky-syphilis-1927-text-ru-v1-a4.pdf",
+       "sha256": "a533c609812ff4850f2718bbed6c20132ede30cf7c972fc596254816131d5d60",
+       "bytes": 593511,
+       "pages": 7
+      },
+      {
+       "format": "a5",
+       "source": "docsrc/eduard/zalensky-syphilis-1927-text-ru-v1-a5-content.pdf",
+       "file": "eduard/docs/syphilis-1927-text-ru/v1/zalensky-syphilis-1927-text-ru-v1-a5.pdf",
+       "sha256": "c21ae2ba19a36236ab89f1da94e182055b6a0fbc2e5008098b5a995bbcc6de66",
+       "bytes": 602644,
+       "pages": 11
+      },
+      {
+       "format": "remarkable-paper-pro",
+       "source": "docsrc/eduard/zalensky-syphilis-1927-text-ru-v1-remarkable-paper-pro-content.pdf",
+       "file": "eduard/docs/syphilis-1927-text-ru/v1/zalensky-syphilis-1927-text-ru-v1-remarkable-paper-pro.pdf",
+       "sha256": "b836b4984ab73b320c4a09ec806feb342c343726ccb17184f07a7ad2c2ef040f",
+       "bytes": 598204,
+       "pages": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "syphilis-1927-commented-ru",
+   "page": "eduard",
+   "lang": "ru",
+   "file_stem": "zalensky-syphilis-1927-commented-ru",
+   "work": "«Сифилис. Популярный очерк» (1927)",
+   "link_text": "Полный текст в современной орфографии, с примечаниями",
+   "desc": "Вся брошюра в современной орфографии, с примечаниями: люди, лекарства, старые слова и то, что медицина знает сегодня. В конце список исправленных опечаток.",
+   "row_name": "Современный текст с примечаниями",
+   "row_desc": "Вся брошюра в современной орфографии; примечания говорят и о том, что медицина знает сегодня.",
+   "start": true,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-24",
+     "status": "released",
+     "released": "2026-12-24T14:19:00Z",
+     "changes": "Первая версия на сайте: полный текст в современной орфографии с примечаниями и списком исправленных опечаток; оформление Noir: чёрная обложка с золотой рамкой, заголовки шрифтом Playfair Display, текст шрифтом Literata. Три формата страницы: A4, A5 и reMarkable Paper Pro.",
+     "formats": [
+      {
+       "format": "a4",
+       "source": "docsrc/eduard/zalensky-syphilis-1927-commented-ru-v1-a4-content.pdf",
+       "file": "eduard/docs/syphilis-1927-commented-ru/v1/zalensky-syphilis-1927-commented-ru-v1-a4.pdf",
+       "sha256": "6ba7b86a9d2893393675a8a2ba619a9261afb95edf4993eec8d926deeda5ed5d",
+       "bytes": 855400,
+       "pages": 9
+      },
+      {
+       "format": "a5",
+       "source": "docsrc/eduard/zalensky-syphilis-1927-commented-ru-v1-a5-content.pdf",
+       "file": "eduard/docs/syphilis-1927-commented-ru/v1/zalensky-syphilis-1927-commented-ru-v1-a5.pdf",
+       "sha256": "174cbc522ad139c98429fb4547853080608f48a18d343c15f89b245070e49252",
+       "bytes": 870761,
+       "pages": 15
+      },
+      {
+       "format": "remarkable-paper-pro",
+       "source": "docsrc/eduard/zalensky-syphilis-1927-commented-ru-v1-remarkable-paper-pro-content.pdf",
+       "file": "eduard/docs/syphilis-1927-commented-ru/v1/zalensky-syphilis-1927-commented-ru-v1-remarkable-paper-pro.pdf",
+       "sha256": "82e57fbb1f5c698a47bc8699df879a6e2842c4569d4c54bc529321edd348f641",
+       "bytes": 862608,
+       "pages": 11
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "syphilis-1927-retold-ru",
+   "page": "eduard",
+   "lang": "ru",
+   "file_stem": "zalensky-syphilis-1927-retold-ru",
+   "work": "«Сифилис. Популярный очерк» (1927)",
+   "link_text": "Пересказ современным языком",
+   "desc": "Брошюра, пересказанная для современного читателя; слова автора и пояснения составителя разделены.",
+   "row_name": "Пересказ",
+   "row_desc": "Простым языком, с пояснениями.",
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-24",
+     "status": "released",
+     "released": "2026-12-24T14:19:00Z",
+     "changes": "Первая версия на сайте: пересказ современным языком; оформление Noir: чёрная обложка с золотой рамкой, заголовки шрифтом Playfair Display, текст шрифтом Literata. Три формата страницы: A4, A5 и reMarkable Paper Pro.",
+     "formats": [
+      {
+       "format": "a4",
+       "source": "docsrc/eduard/zalensky-syphilis-1927-retold-ru-v1-a4-content.pdf",
+       "file": "eduard/docs/syphilis-1927-retold-ru/v1/zalensky-syphilis-1927-retold-ru-v1-a4.pdf",
+       "sha256": "8d456157342ec5e6dfffcebb325d436f814a45124555ebaa53236f0c9512a8e4",
+       "bytes": 644069,
+       "pages": 7
+      },
+      {
+       "format": "a5",
+       "source": "docsrc/eduard/zalensky-syphilis-1927-retold-ru-v1-a5-content.pdf",
+       "file": "eduard/docs/syphilis-1927-retold-ru/v1/zalensky-syphilis-1927-retold-ru-v1-a5.pdf",
+       "sha256": "bb17c8f067fa8fbfb34ee5079574af146e0b4cf59c8b16e769bbf488a8dbd982",
+       "bytes": 652246,
+       "pages": 11
+      },
+      {
+       "format": "remarkable-paper-pro",
+       "source": "docsrc/eduard/zalensky-syphilis-1927-retold-ru-v1-remarkable-paper-pro-content.pdf",
+       "file": "eduard/docs/syphilis-1927-retold-ru/v1/zalensky-syphilis-1927-retold-ru-v1-remarkable-paper-pro.pdf",
+       "sha256": "72693bd4441fec3914df2f83126a8b141193f3b4d0f6afc2bee7480a812f78f4",
+       "bytes": 649180,
+       "pages": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "syphilis-1927-annotated-en",
+   "page": "eduard",
+   "lang": "en",
+   "file_stem": "zalensky-syphilis-1927-annotated-en",
+   "work": "Syphilis. A Popular Essay (1927)",
+   "link_text": "English translation with notes",
+   "desc": "The whole pamphlet in English, with notes on people, medicines and old words, and on what medicine knows today; a list of the corrected misprints.",
+   "row_desc": "The whole pamphlet in English; the notes also say what medicine knows today.",
+   "start": true,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-24",
+     "status": "released",
+     "released": "2026-12-24T14:19:00Z",
+     "changes": "First version on the site: the complete English translation with notes and a list of the corrected misprints; Noir design: black cover with a gold frame, headings in Playfair Display, text in Literata. Three page formats: A4, A5 and reMarkable Paper Pro.",
+     "formats": [
+      {
+       "format": "a4",
+       "source": "docsrc/eduard/zalensky-syphilis-1927-annotated-en-v1-a4-content.pdf",
+       "file": "eduard/docs/syphilis-1927-annotated-en/v1/zalensky-syphilis-1927-annotated-en-v1-a4.pdf",
+       "sha256": "b7a8c6f620f0fd5c81a67113b09e791b557921a0592f26463f4b9cceb8409d0e",
+       "bytes": 801143,
+       "pages": 9
+      },
+      {
+       "format": "a5",
+       "source": "docsrc/eduard/zalensky-syphilis-1927-annotated-en-v1-a5-content.pdf",
+       "file": "eduard/docs/syphilis-1927-annotated-en/v1/zalensky-syphilis-1927-annotated-en-v1-a5.pdf",
+       "sha256": "548727f2c46200411c792e7e8dcbcbe2f11e694b9177556ab787c02f1ffca028",
+       "bytes": 815253,
+       "pages": 14
+      },
+      {
+       "format": "remarkable-paper-pro",
+       "source": "docsrc/eduard/zalensky-syphilis-1927-annotated-en-v1-remarkable-paper-pro-content.pdf",
+       "file": "eduard/docs/syphilis-1927-annotated-en/v1/zalensky-syphilis-1927-annotated-en-v1-remarkable-paper-pro.pdf",
+       "sha256": "a1025f1fba6240a59553968c95bc401455fff5b7872384f225f508431f8af2b0",
+       "bytes": 807599,
+       "pages": 11
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "syphilis-1927-retold-en",
+   "page": "eduard",
+   "lang": "en",
+   "file_stem": "zalensky-syphilis-1927-retold-en",
+   "work": "Syphilis. A Popular Essay (1927)",
+   "link_text": "Retold in English",
+   "desc": "The pamphlet retold for today’s reader; the author’s words and the editor’s explanations are kept apart.",
+   "row_desc": "In plain language, with explanations.",
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-24",
+     "status": "released",
+     "released": "2026-12-24T14:19:00Z",
+     "changes": "First version on the site: the pamphlet retold in English; Noir design: black cover with a gold frame, headings in Playfair Display, text in Literata. Three page formats: A4, A5 and reMarkable Paper Pro.",
+     "formats": [
+      {
+       "format": "a4",
+       "source": "docsrc/eduard/zalensky-syphilis-1927-retold-en-v1-a4-content.pdf",
+       "file": "eduard/docs/syphilis-1927-retold-en/v1/zalensky-syphilis-1927-retold-en-v1-a4.pdf",
+       "sha256": "41418bb99dade0efd78010ab2f1c4cca40083821cb58d5564070e6a0f3e565c7",
+       "bytes": 591825,
+       "pages": 7
+      },
+      {
+       "format": "a5",
+       "source": "docsrc/eduard/zalensky-syphilis-1927-retold-en-v1-a5-content.pdf",
+       "file": "eduard/docs/syphilis-1927-retold-en/v1/zalensky-syphilis-1927-retold-en-v1-a5.pdf",
+       "sha256": "a5a9d5d1e8c2ac870de0653408a0176328daf23569054e63540383770cadb6f7",
+       "bytes": 599297,
+       "pages": 11
+      },
+      {
+       "format": "remarkable-paper-pro",
+       "source": "docsrc/eduard/zalensky-syphilis-1927-retold-en-v1-remarkable-paper-pro-content.pdf",
+       "file": "eduard/docs/syphilis-1927-retold-en/v1/zalensky-syphilis-1927-retold-en-v1-remarkable-paper-pro.pdf",
+       "sha256": "36e644159e2669b436af53c2753ee371ae765e9879b020087623be7ba4260c49",
+       "bytes": 595534,
+       "pages": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "influenza-1927-original",
+   "page": "eduard",
+   "lang": "ru",
+   "file_stem": "zalensky-influenza-1927-original",
+   "work": "«Инфлуэнца или грипп. Популярный очерк» (1927)",
+   "link_text": "Оригинал: скан брошюры",
+   "desc": "Печатная брошюра: обложка, титульный лист, 17 страниц текста и список опечаток, по одной странице скана на каждой странице PDF. Скан из цифровой библиотеки Тартуского университета.",
+   "row_name": "Скан оригинала",
+   "row_desc": "Печатная брошюра, страница за страницей.",
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-24",
+     "status": "released",
+     "released": "2026-12-24T14:19:00Z",
+     "changes": "Первая версия на сайте: скан брошюры; обложка в оформлении Noir (чёрная, с золотой рамкой). Три формата страницы: A4, A5 и reMarkable Paper Pro.",
+     "formats": [
+      {
+       "format": "a4",
+       "source": "docsrc/eduard/zalensky-influenza-1927-original-v1-a4-content.pdf",
+       "file": "eduard/docs/influenza-1927-original/v1/zalensky-influenza-1927-original-v1-a4.pdf",
+       "sha256": "1a096ce7787af2aac21c271aa28a5d2de6da526241070daf7fbbabca9d40584d",
+       "bytes": 8110583,
+       "pages": 21
+      },
+      {
+       "format": "a5",
+       "source": "docsrc/eduard/zalensky-influenza-1927-original-v1-a5-content.pdf",
+       "file": "eduard/docs/influenza-1927-original/v1/zalensky-influenza-1927-original-v1-a5.pdf",
+       "sha256": "0850260f8d106ba17d4450556effb3ddde8ac51f4553c53e424c54104631904a",
+       "bytes": 8110952,
+       "pages": 21
+      },
+      {
+       "format": "remarkable-paper-pro",
+       "source": "docsrc/eduard/zalensky-influenza-1927-original-v1-remarkable-paper-pro-content.pdf",
+       "file": "eduard/docs/influenza-1927-original/v1/zalensky-influenza-1927-original-v1-remarkable-paper-pro.pdf",
+       "sha256": "5c2680a40d50d4b73cd5976749557f957cf8408c1b179216a5eae73be4531cbb",
+       "bytes": 8111179,
+       "pages": 21
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "influenza-1927-text-ru",
+   "page": "eduard",
+   "lang": "ru",
+   "file_stem": "zalensky-influenza-1927-text-ru",
+   "work": "«Инфлуэнца или грипп. Популярный очерк» (1927)",
+   "link_text": "Полный текст в орфографии оригинала",
+   "desc": "Вся брошюра, набранная по скану, в старой орфографии, с опечатками оригинала и авторским списком опечаток; номера страниц в квадратных скобках.",
+   "row_name": "Текст в орфографии оригинала",
+   "row_desc": "Вся брошюра, набранная по скану, с номерами страниц оригинала.",
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-24",
+     "status": "released",
+     "released": "2026-12-24T14:19:00Z",
+     "changes": "Первая версия на сайте: полный текст в орфографии оригинала; оформление Noir: чёрная обложка с золотой рамкой, заголовки шрифтом Playfair Display, текст шрифтом Literata. Три формата страницы: A4, A5 и reMarkable Paper Pro.",
+     "formats": [
+      {
+       "format": "a4",
+       "source": "docsrc/eduard/zalensky-influenza-1927-text-ru-v1-a4-content.pdf",
+       "file": "eduard/docs/influenza-1927-text-ru/v1/zalensky-influenza-1927-text-ru-v1-a4.pdf",
+       "sha256": "74885b7ea384548df63fd62782a9bdb294ed7a9a5c788a1e46c0d43b2d3fbe7f",
+       "bytes": 817341,
+       "pages": 15
+      },
+      {
+       "format": "a5",
+       "source": "docsrc/eduard/zalensky-influenza-1927-text-ru-v1-a5-content.pdf",
+       "file": "eduard/docs/influenza-1927-text-ru/v1/zalensky-influenza-1927-text-ru-v1-a5.pdf",
+       "sha256": "7924a09afaf990885f5501a3ca24e4ad2ccb1029cc5c21147e9e8ebd71a3bbe6",
+       "bytes": 833980,
+       "pages": 27
+      },
+      {
+       "format": "remarkable-paper-pro",
+       "source": "docsrc/eduard/zalensky-influenza-1927-text-ru-v1-remarkable-paper-pro-content.pdf",
+       "file": "eduard/docs/influenza-1927-text-ru/v1/zalensky-influenza-1927-text-ru-v1-remarkable-paper-pro.pdf",
+       "sha256": "ad6b25896b09506bf4ac8c1e15d841fe769a24b7eb5320191195bcf9bf6890dc",
+       "bytes": 825044,
+       "pages": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "influenza-1927-commented-ru",
+   "page": "eduard",
+   "lang": "ru",
+   "file_stem": "zalensky-influenza-1927-commented-ru",
+   "work": "«Инфлуэнца или грипп. Популярный очерк» (1927)",
+   "link_text": "Полный текст в современной орфографии, с примечаниями",
+   "desc": "Вся брошюра в современной орфографии, с примечаниями: люди, лекарства, старые слова и то, что медицина знает о гриппе сегодня. В конце список исправленных опечаток.",
+   "row_name": "Современный текст с примечаниями",
+   "row_desc": "Вся брошюра в современной орфографии; примечания говорят и о том, что медицина знает сегодня.",
+   "start": true,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-24",
+     "status": "released",
+     "released": "2026-12-24T14:19:00Z",
+     "changes": "Первая версия на сайте: полный текст в современной орфографии с примечаниями и списком исправленных опечаток; оформление Noir: чёрная обложка с золотой рамкой, заголовки шрифтом Playfair Display, текст шрифтом Literata. Три формата страницы: A4, A5 и reMarkable Paper Pro.",
+     "formats": [
+      {
+       "format": "a4",
+       "source": "docsrc/eduard/zalensky-influenza-1927-commented-ru-v1-a4-content.pdf",
+       "file": "eduard/docs/influenza-1927-commented-ru/v1/zalensky-influenza-1927-commented-ru-v1-a4.pdf",
+       "sha256": "3c31af74f22782daa853274f635c0cda4147cdaca38b5f1be04f6d8b5237eeeb",
+       "bytes": 1329107,
+       "pages": 20
+      },
+      {
+       "format": "a5",
+       "source": "docsrc/eduard/zalensky-influenza-1927-commented-ru-v1-a5-content.pdf",
+       "file": "eduard/docs/influenza-1927-commented-ru/v1/zalensky-influenza-1927-commented-ru-v1-a5.pdf",
+       "sha256": "61b48d084fe041c5360c2459b6e2185c74b9d71d3351e6c1ea1dc28a83abb21c",
+       "bytes": 1366663,
+       "pages": 36
+      },
+      {
+       "format": "remarkable-paper-pro",
+       "source": "docsrc/eduard/zalensky-influenza-1927-commented-ru-v1-remarkable-paper-pro-content.pdf",
+       "file": "eduard/docs/influenza-1927-commented-ru/v1/zalensky-influenza-1927-commented-ru-v1-remarkable-paper-pro.pdf",
+       "sha256": "513f38ee3f34b5c7f154c88c45980a121319fec9d8754bbfe9266033a4662ff6",
+       "bytes": 1341851,
+       "pages": 26
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "influenza-1927-retold-ru",
+   "page": "eduard",
+   "lang": "ru",
+   "file_stem": "zalensky-influenza-1927-retold-ru",
+   "work": "«Инфлуэнца или грипп. Популярный очерк» (1927)",
+   "link_text": "Пересказ современным языком",
+   "desc": "Брошюра, пересказанная для современного читателя примерно вдвое короче; слова автора и пояснения составителя разделены.",
+   "row_name": "Пересказ",
+   "row_desc": "Вдвое короче и простым языком, с пояснениями.",
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-24",
+     "status": "released",
+     "released": "2026-12-24T14:19:00Z",
+     "changes": "Первая версия на сайте: пересказ современным языком; оформление Noir: чёрная обложка с золотой рамкой, заголовки шрифтом Playfair Display, текст шрифтом Literata. Три формата страницы: A4, A5 и reMarkable Paper Pro.",
+     "formats": [
+      {
+       "format": "a4",
+       "source": "docsrc/eduard/zalensky-influenza-1927-retold-ru-v1-a4-content.pdf",
+       "file": "eduard/docs/influenza-1927-retold-ru/v1/zalensky-influenza-1927-retold-ru-v1-a4.pdf",
+       "sha256": "54ac8aeaa0abbc35e417d29d465972d9cc16de3e2c88dc1631516ab00f5e2e96",
+       "bytes": 726894,
+       "pages": 11
+      },
+      {
+       "format": "a5",
+       "source": "docsrc/eduard/zalensky-influenza-1927-retold-ru-v1-a5-content.pdf",
+       "file": "eduard/docs/influenza-1927-retold-ru/v1/zalensky-influenza-1927-retold-ru-v1-a5.pdf",
+       "sha256": "64ddc0346e037ab8566810ebf3275cd518993a861d9618d7b7ea24dfbf3a5f24",
+       "bytes": 738347,
+       "pages": 18
+      },
+      {
+       "format": "remarkable-paper-pro",
+       "source": "docsrc/eduard/zalensky-influenza-1927-retold-ru-v1-remarkable-paper-pro-content.pdf",
+       "file": "eduard/docs/influenza-1927-retold-ru/v1/zalensky-influenza-1927-retold-ru-v1-remarkable-paper-pro.pdf",
+       "sha256": "ef5e0f27fa9a14a406a20b2a9288d925065dc750101d99945bcfc16fb2e7eb60",
+       "bytes": 731327,
+       "pages": 14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "influenza-1927-annotated-en",
+   "page": "eduard",
+   "lang": "en",
+   "file_stem": "zalensky-influenza-1927-annotated-en",
+   "work": "Influenza, or the Grippe. A Popular Essay (1927)",
+   "link_text": "English translation with notes",
+   "desc": "The whole pamphlet in English, with notes on people, medicines and old words, and on what medicine knows about influenza today; a list of the corrected misprints.",
+   "row_desc": "The whole pamphlet in English; the notes also say what medicine knows today.",
+   "start": true,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-24",
+     "status": "released",
+     "released": "2026-12-24T14:19:00Z",
+     "changes": "First version on the site: the complete English translation with notes and a list of the corrected misprints; Noir design: black cover with a gold frame, headings in Playfair Display, text in Literata. Three page formats: A4, A5 and reMarkable Paper Pro.",
+     "formats": [
+      {
+       "format": "a4",
+       "source": "docsrc/eduard/zalensky-influenza-1927-annotated-en-v1-a4-content.pdf",
+       "file": "eduard/docs/influenza-1927-annotated-en/v1/zalensky-influenza-1927-annotated-en-v1-a4.pdf",
+       "sha256": "0f16148b18b7183c254f3cd8a8a71d7d4323134f32f0e239f1d5684d89e7d5a5",
+       "bytes": 1249755,
+       "pages": 18
+      },
+      {
+       "format": "a5",
+       "source": "docsrc/eduard/zalensky-influenza-1927-annotated-en-v1-a5-content.pdf",
+       "file": "eduard/docs/influenza-1927-annotated-en/v1/zalensky-influenza-1927-annotated-en-v1-a5.pdf",
+       "sha256": "deea43e76878e66e9f26d5bb38ea8064dab83845d79958a949447fc3d2e0dd1c",
+       "bytes": 1287199,
+       "pages": 33
+      },
+      {
+       "format": "remarkable-paper-pro",
+       "source": "docsrc/eduard/zalensky-influenza-1927-annotated-en-v1-remarkable-paper-pro-content.pdf",
+       "file": "eduard/docs/influenza-1927-annotated-en/v1/zalensky-influenza-1927-annotated-en-v1-remarkable-paper-pro.pdf",
+       "sha256": "ccf2f1a15fdeb2eb555bef221284c0142d4cfd839eb7ce29ae92a93c54c6b374",
+       "bytes": 1265238,
+       "pages": 24
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "influenza-1927-retold-en",
+   "page": "eduard",
+   "lang": "en",
+   "file_stem": "zalensky-influenza-1927-retold-en",
+   "work": "Influenza, or the Grippe. A Popular Essay (1927)",
+   "link_text": "Retold in English",
+   "desc": "The pamphlet retold for today’s reader, about half as long; the author’s words and the editor’s explanations are kept apart.",
+   "row_desc": "Half as long, in plain language, with explanations.",
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-24",
+     "status": "released",
+     "released": "2026-12-24T14:19:00Z",
+     "changes": "First version on the site: the pamphlet retold in English; Noir design: black cover with a gold frame, headings in Playfair Display, text in Literata. Three page formats: A4, A5 and reMarkable Paper Pro.",
+     "formats": [
+      {
+       "format": "a4",
+       "source": "docsrc/eduard/zalensky-influenza-1927-retold-en-v1-a4-content.pdf",
+       "file": "eduard/docs/influenza-1927-retold-en/v1/zalensky-influenza-1927-retold-en-v1-a4.pdf",
+       "sha256": "e016c666be394f0d84c0a4fb6ef840fd4989a84f6c4369eff4c398be45e08d40",
+       "bytes": 675592,
+       "pages": 11
+      },
+      {
+       "format": "a5",
+       "source": "docsrc/eduard/zalensky-influenza-1927-retold-en-v1-a5-content.pdf",
+       "file": "eduard/docs/influenza-1927-retold-en/v1/zalensky-influenza-1927-retold-en-v1-a5.pdf",
+       "sha256": "4a8c4cbf3bb55e373a4d37a4f528c84394d3807c11087c72b9c4c4772c019f0d",
+       "bytes": 686142,
+       "pages": 18
+      },
+      {
+       "format": "remarkable-paper-pro",
+       "source": "docsrc/eduard/zalensky-influenza-1927-retold-en-v1-remarkable-paper-pro-content.pdf",
+       "file": "eduard/docs/influenza-1927-retold-en/v1/zalensky-influenza-1927-retold-en-v1-remarkable-paper-pro.pdf",
+       "sha256": "154b2e124916ea7c794c647493e9b3c2a5887df60ebe984be3e99442fa060601",
+       "bytes": 680422,
+       "pages": 13
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "village-songs-1912-original",
+   "page": "eduard",
+   "lang": "ru",
+   "file_stem": "zalensky-village-songs-1912-original",
+   "work": "«Что поёт современная деревня Псковского уезда» (1912)",
+   "link_text": "Оригинал: скан книги 1912 года",
+   "desc": "Печатная книга в орфографии того времени (до 1918 года): обложка и все 184 страницы, разворот за разворотом. Скан из электронной библиотеки «Псковиана» Псковской областной универсальной научной библиотеки.",
+   "row_name": "Скан оригинала",
+   "row_desc": "Печатная книга 1912 года, разворот за разворотом.",
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-24",
+     "status": "released",
+     "released": "2026-12-24T14:19:00Z",
+     "changes": "Первая версия на сайте: скан книги 1912 года, уменьшенная копия для чтения с экрана; обложка в оформлении Noir (чёрная, с золотой рамкой). Три формата страницы: A4, A5 и reMarkable Paper Pro.",
+     "formats": [
+      {
+       "format": "a4",
+       "source": "docsrc/eduard/zalensky-village-songs-1912-original-v1-a4-content.pdf",
+       "file": "eduard/docs/village-songs-1912-original/v1/zalensky-village-songs-1912-original-v1-a4.pdf",
+       "sha256": "89398fa799b58cfe81a9331b5e092297cf176dc4f014dd7a09cfec2d1a1b4bdf",
+       "bytes": 27062028,
+       "pages": 95
+      },
+      {
+       "format": "a5",
+       "source": "docsrc/eduard/zalensky-village-songs-1912-original-v1-a5-content.pdf",
+       "file": "eduard/docs/village-songs-1912-original/v1/zalensky-village-songs-1912-original-v1-a5.pdf",
+       "sha256": "bdb2d4531b22678860d72510f919368fc33a26e58b42c82b926d44bead7cccdd",
+       "bytes": 27062156,
+       "pages": 95
+      },
+      {
+       "format": "remarkable-paper-pro",
+       "source": "docsrc/eduard/zalensky-village-songs-1912-original-v1-remarkable-paper-pro-content.pdf",
+       "file": "eduard/docs/village-songs-1912-original/v1/zalensky-village-songs-1912-original-v1-remarkable-paper-pro.pdf",
+       "sha256": "a42533fc0e63ad9578ec934c3f630a063997a5ac8b0f08eefc07d4b3fabd2c3b",
+       "bytes": 27062460,
+       "pages": 95
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "village-songs-1912-text-ru",
+   "page": "eduard",
+   "lang": "ru",
+   "file_stem": "zalensky-village-songs-1912-text-ru",
+   "work": "«Что поёт современная деревня Псковского уезда» (1912)",
+   "link_text": "Полный текст в орфографии оригинала",
+   "desc": "Вся книга, набранная по скану, в дореформенной орфографии: очерки Заленского и все 993 песни; номера страниц оригинала в квадратных скобках.",
+   "row_name": "Текст в орфографии 1912 года",
+   "row_desc": "Очерки и все 993 песни, набранные по скану, с номерами страниц оригинала.",
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-24",
+     "status": "released",
+     "released": "2026-12-24T14:19:00Z",
+     "changes": "Первая версия на сайте: полный текст в орфографии оригинала; оформление Noir: чёрная обложка с золотой рамкой, заголовки шрифтом Playfair Display, текст шрифтом Literata. Три формата страницы: A4, A5 и reMarkable Paper Pro.",
+     "formats": [
+      {
+       "format": "a4",
+       "source": "docsrc/eduard/zalensky-village-songs-1912-text-ru-v1-a4-content.pdf",
+       "file": "eduard/docs/village-songs-1912-text-ru/v1/zalensky-village-songs-1912-text-ru-v1-a4.pdf",
+       "sha256": "655c19c94d31903625cbdcf84121285c8c04df341c439dda4c9ab5a369c5e85f",
+       "bytes": 1297461,
+       "pages": 152
+      },
+      {
+       "format": "a5",
+       "source": "docsrc/eduard/zalensky-village-songs-1912-text-ru-v1-a5-content.pdf",
+       "file": "eduard/docs/village-songs-1912-text-ru/v1/zalensky-village-songs-1912-text-ru-v1-a5.pdf",
+       "sha256": "7d06ccb0b6cd960fd76eb650f79846da6c2ca4b52da5a6691b66f3eb6482b012",
+       "bytes": 1389638,
+       "pages": 224
+      },
+      {
+       "format": "remarkable-paper-pro",
+       "source": "docsrc/eduard/zalensky-village-songs-1912-text-ru-v1-remarkable-paper-pro-content.pdf",
+       "file": "eduard/docs/village-songs-1912-text-ru/v1/zalensky-village-songs-1912-text-ru-v1-remarkable-paper-pro.pdf",
+       "sha256": "2ca284d2d669891fbbfa3a9c25b1f5529850edbd0729c9cbf2c3c93043bc0d09",
+       "bytes": 1348189,
+       "pages": 189
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "village-songs-1912-commented-ru",
+   "page": "eduard",
+   "lang": "ru",
+   "file_stem": "zalensky-village-songs-1912-commented-ru",
+   "work": "«Что поёт современная деревня Псковского уезда» (1912)",
+   "link_text": "Полный текст в современной орфографии, с примечаниями",
+   "desc": "Вся книга в современной орфографии: очерки и все 993 песни, с примечаниями о словах, вещах и обычаях, словарём народных слов и списком исправленных опечаток.",
+   "row_name": "Современный текст с примечаниями",
+   "row_desc": "Очерки и все 993 песни, с примечаниями и словарём народных слов.",
+   "start": true,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-24",
+     "status": "released",
+     "released": "2026-12-24T14:19:00Z",
+     "changes": "Первая версия на сайте: полный текст в современной орфографии с примечаниями, словарём народных слов и списком исправленных опечаток; оформление Noir: чёрная обложка с золотой рамкой, заголовки шрифтом Playfair Display, текст шрифтом Literata. Три формата страницы: A4, A5 и reMarkable Paper Pro.",
+     "formats": [
+      {
+       "format": "a4",
+       "source": "docsrc/eduard/zalensky-village-songs-1912-commented-ru-v1-a4-content.pdf",
+       "file": "eduard/docs/village-songs-1912-commented-ru/v1/zalensky-village-songs-1912-commented-ru-v1-a4.pdf",
+       "sha256": "ca474180a8f5438b46755b05bece97b7c67f26135084c810f73d8d98b7001133",
+       "bytes": 4154703,
+       "pages": 182
+      },
+      {
+       "format": "a5",
+       "source": "docsrc/eduard/zalensky-village-songs-1912-commented-ru-v1-a5-content.pdf",
+       "file": "eduard/docs/village-songs-1912-commented-ru/v1/zalensky-village-songs-1912-commented-ru-v1-a5.pdf",
+       "sha256": "b2a1468b7ba5fbdee276bb5ad16414fb7dd6e49a5d2a99032f500ffda0ac0ccf",
+       "bytes": 4352790,
+       "pages": 280
+      },
+      {
+       "format": "remarkable-paper-pro",
+       "source": "docsrc/eduard/zalensky-village-songs-1912-commented-ru-v1-remarkable-paper-pro-content.pdf",
+       "file": "eduard/docs/village-songs-1912-commented-ru/v1/zalensky-village-songs-1912-commented-ru-v1-remarkable-paper-pro.pdf",
+       "sha256": "0707bd58f79a74f9f40540f1ff5d87fd5ff96c2ed75cdad68c2ba12942d49662",
+       "bytes": 4263643,
+       "pages": 235
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "village-songs-1912-retold-ru",
+   "page": "eduard",
+   "lang": "ru",
+   "file_stem": "zalensky-village-songs-1912-retold-ru",
+   "work": "«Что поёт современная деревня Псковского уезда» (1912)",
+   "link_text": "Пересказ современным языком",
+   "desc": "Книга, пересказанная для современного читателя: мысли автора по порядку и то, о чём пела деревня, с лучшими песнями; слова автора и пояснения составителя разделены.",
+   "row_name": "Пересказ",
+   "row_desc": "О чём пела деревня: рассказ с лучшими песнями и пояснениями.",
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-24",
+     "status": "released",
+     "released": "2026-12-24T14:19:00Z",
+     "changes": "Первая версия на сайте: пересказ современным языком с избранными песнями; оформление Noir: чёрная обложка с золотой рамкой, заголовки шрифтом Playfair Display, текст шрифтом Literata. Три формата страницы: A4, A5 и reMarkable Paper Pro.",
+     "formats": [
+      {
+       "format": "a4",
+       "source": "docsrc/eduard/zalensky-village-songs-1912-retold-ru-v1-a4-content.pdf",
+       "file": "eduard/docs/village-songs-1912-retold-ru/v1/zalensky-village-songs-1912-retold-ru-v1-a4.pdf",
+       "sha256": "0d8e1d324ba93ee61f3873b56ba333c9a8f439fa3097fd9afc336d775bbe6691",
+       "bytes": 921905,
+       "pages": 46
+      },
+      {
+       "format": "a5",
+       "source": "docsrc/eduard/zalensky-village-songs-1912-retold-ru-v1-a5-content.pdf",
+       "file": "eduard/docs/village-songs-1912-retold-ru/v1/zalensky-village-songs-1912-retold-ru-v1-a5.pdf",
+       "sha256": "f88c568510e5925e1a760a7d946b548b2e8f5f487239907b1eb3b23033cfcff8",
+       "bytes": 962999,
+       "pages": 73
+      },
+      {
+       "format": "remarkable-paper-pro",
+       "source": "docsrc/eduard/zalensky-village-songs-1912-retold-ru-v1-remarkable-paper-pro-content.pdf",
+       "file": "eduard/docs/village-songs-1912-retold-ru/v1/zalensky-village-songs-1912-retold-ru-v1-remarkable-paper-pro.pdf",
+       "sha256": "ab2e7a89ab7927cee173de9e59f2aa5975c75303bdf7e88ea948e9bf3fdd842c",
+       "bytes": 942415,
+       "pages": 58
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "village-songs-1912-views-ru",
+   "page": "eduard",
+   "lang": "ru",
+   "file_stem": "zalensky-village-songs-1912-views-ru",
+   "work": "«Что поёт современная деревня Псковского уезда» (1912)",
+   "link_text": "Взгляды Заленского",
+   "desc": "Двадцать две мысли автора о песнях и о деревне: каждая его собственными словами, с тем, что он писал о том же в 1908 году, и с песнями, которые его подтверждают или с ним спорят.",
+   "row_name": "Взгляды Заленского",
+   "row_desc": "Что он думал о любви, водке, гармони и женской доле и что отвечают ему песни.",
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-24",
+     "status": "released",
+     "released": "2026-12-24T14:19:00Z",
+     "changes": "Первая версия на сайте: двадцать две мысли автора с цитатами, подсчётами и песнями; оформление Noir: чёрная обложка с золотой рамкой, заголовки шрифтом Playfair Display, текст шрифтом Literata. Три формата страницы: A4, A5 и reMarkable Paper Pro.",
+     "formats": [
+      {
+       "format": "a4",
+       "source": "docsrc/eduard/zalensky-village-songs-1912-views-ru-v1-a4-content.pdf",
+       "file": "eduard/docs/village-songs-1912-views-ru/v1/zalensky-village-songs-1912-views-ru-v1-a4.pdf",
+       "sha256": "672820a260b49e31e08e8fb838ad999a2147a85142235aa58d6e35299b116585",
+       "bytes": 882119,
+       "pages": 28
+      },
+      {
+       "format": "a5",
+       "source": "docsrc/eduard/zalensky-village-songs-1912-views-ru-v1-a5-content.pdf",
+       "file": "eduard/docs/village-songs-1912-views-ru/v1/zalensky-village-songs-1912-views-ru-v1-a5.pdf",
+       "sha256": "86ddd0fd67132146b74c8cd502615ce1c67ab9d824b731d51562b39f159a3bb6",
+       "bytes": 900668,
+       "pages": 46
+      },
+      {
+       "format": "remarkable-paper-pro",
+       "source": "docsrc/eduard/zalensky-village-songs-1912-views-ru-v1-remarkable-paper-pro-content.pdf",
+       "file": "eduard/docs/village-songs-1912-views-ru/v1/zalensky-village-songs-1912-views-ru-v1-remarkable-paper-pro.pdf",
+       "sha256": "5cd7c4f80e17cba831561f9cfd11f353444f5f0bb1f1343d90fd159b65adf44b",
+       "bytes": 890079,
+       "pages": 35
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "village-songs-1912-annotated-en",
+   "page": "eduard",
+   "lang": "en",
+   "file_stem": "zalensky-village-songs-1912-annotated-en",
+   "work": "What the Village Sings Today: Songs of the Pskov District (1912)",
+   "link_text": "English translation with notes",
+   "desc": "The whole book in English: Zalensky’s essays and all 993 songs in rhythmical English, with the plain meaning under each song, notes and a glossary.",
+   "row_desc": "The essays and all 993 songs in rhythmical English, the plain meaning under each, with notes.",
+   "start": true,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-24",
+     "status": "released",
+     "released": "2026-12-24T14:19:00Z",
+     "changes": "First version on the site: the complete English translation: the essays and all 993 songs in rhythmical English, with the plain meaning under each song, notes and a glossary; Noir design: black cover with a gold frame, headings in Playfair Display, text in Literata. Three page formats: A4, A5 and reMarkable Paper Pro.",
+     "formats": [
+      {
+       "format": "a4",
+       "source": "docsrc/eduard/zalensky-village-songs-1912-annotated-en-v1-a4-content.pdf",
+       "file": "eduard/docs/village-songs-1912-annotated-en/v1/zalensky-village-songs-1912-annotated-en-v1-a4.pdf",
+       "sha256": "22078a4617a55e9f94462dc994981bddfda2df1f28a5b09f6211e8258ac472c3",
+       "bytes": 4927382,
+       "pages": 214
+      },
+      {
+       "format": "a5",
+       "source": "docsrc/eduard/zalensky-village-songs-1912-annotated-en-v1-a5-content.pdf",
+       "file": "eduard/docs/village-songs-1912-annotated-en/v1/zalensky-village-songs-1912-annotated-en-v1-a5.pdf",
+       "sha256": "27f5c4fe711476f54c9d13b61f8e8a8d4e4fa7d2546daee47e4408ee24b66760",
+       "bytes": 5201799,
+       "pages": 354
+      },
+      {
+       "format": "remarkable-paper-pro",
+       "source": "docsrc/eduard/zalensky-village-songs-1912-annotated-en-v1-remarkable-paper-pro-content.pdf",
+       "file": "eduard/docs/village-songs-1912-annotated-en/v1/zalensky-village-songs-1912-annotated-en-v1-remarkable-paper-pro.pdf",
+       "sha256": "1e79a54ddefcb516b96b1dc60b27b8d3616561f86a9d888ef46b57024d83a004",
+       "bytes": 5066078,
+       "pages": 283
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "village-songs-1912-four-versions-en",
+   "page": "eduard",
+   "lang": "en",
+   "file_stem": "zalensky-village-songs-1912-four-versions-en",
+   "work": "What the Village Sings Today: Songs of the Pskov District (1912)",
+   "link_text": "The songs in four versions",
+   "desc": "All 993 songs, line by line in four versions: the Russian text, the same words in singing letters with the stress marked, the plain meaning and the rhythmical English. With a key to the sounds, for singing along or learning Russian; a page in Russian explains it too.",
+   "row_name": "The songs in four versions",
+   "row_desc": "All 993 songs: Russian, singing letters with the stress, plain meaning, English verse, side by side.",
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-24",
+     "status": "released",
+     "released": "2026-12-24T14:19:00Z",
+     "changes": "First version on the site: all 993 songs line by line in four versions: Russian, singing letters with stress marks, plain meaning and rhythmical English; Noir design: black cover with a gold frame, headings in Playfair Display, text in Literata. Three page formats: A4, A5 and reMarkable Paper Pro.",
+     "formats": [
+      {
+       "format": "a4",
+       "source": "docsrc/eduard/zalensky-village-songs-1912-four-versions-en-v1-a4-content.pdf",
+       "file": "eduard/docs/village-songs-1912-four-versions-en/v1/zalensky-village-songs-1912-four-versions-en-v1-a4.pdf",
+       "sha256": "ed8bcfe18ce23cd7667ed4b1f585424deddfe99fed7821e8d1e730bc6bda3e96",
+       "bytes": 4053214,
+       "pages": 320
+      },
+      {
+       "format": "a5",
+       "source": "docsrc/eduard/zalensky-village-songs-1912-four-versions-en-v1-a5-content.pdf",
+       "file": "eduard/docs/village-songs-1912-four-versions-en/v1/zalensky-village-songs-1912-four-versions-en-v1-a5.pdf",
+       "sha256": "ea50c9f44e3c24d8e26c416bd38900bbaedcbd398c836459b189f3b2ef9d2ae0",
+       "bytes": 4202117,
+       "pages": 427
+      },
+      {
+       "format": "remarkable-paper-pro",
+       "source": "docsrc/eduard/zalensky-village-songs-1912-four-versions-en-v1-remarkable-paper-pro-content.pdf",
+       "file": "eduard/docs/village-songs-1912-four-versions-en/v1/zalensky-village-songs-1912-four-versions-en-v1-remarkable-paper-pro.pdf",
+       "sha256": "696694deeb285be750508b82931714bc094b2061f2bcb16ced98909f2af2f55e",
+       "bytes": 4099907,
+       "pages": 389
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "village-songs-1912-retold-en",
+   "page": "eduard",
+   "lang": "en",
+   "file_stem": "zalensky-village-songs-1912-retold-en",
+   "work": "What the Village Sings Today: Songs of the Pskov District (1912)",
+   "link_text": "Retold in English",
+   "desc": "The book retold for today’s reader: the author’s thoughts in order and what the village sang about, with the best songs; the author’s words and the editor’s explanations are kept apart.",
+   "row_desc": "What the village sang about: a story with the best songs and explanations.",
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-24",
+     "status": "released",
+     "released": "2026-12-24T14:19:00Z",
+     "changes": "First version on the site: the book retold in English with a choice of the songs; Noir design: black cover with a gold frame, headings in Playfair Display, text in Literata. Three page formats: A4, A5 and reMarkable Paper Pro.",
+     "formats": [
+      {
+       "format": "a4",
+       "source": "docsrc/eduard/zalensky-village-songs-1912-retold-en-v1-a4-content.pdf",
+       "file": "eduard/docs/village-songs-1912-retold-en/v1/zalensky-village-songs-1912-retold-en-v1-a4.pdf",
+       "sha256": "57838cedc247418a5366ec2a14cef3702a49de5f6e908fcf519a990b7eb81b3a",
+       "bytes": 948353,
+       "pages": 47
+      },
+      {
+       "format": "a5",
+       "source": "docsrc/eduard/zalensky-village-songs-1912-retold-en-v1-a5-content.pdf",
+       "file": "eduard/docs/village-songs-1912-retold-en/v1/zalensky-village-songs-1912-retold-en-v1-a5.pdf",
+       "sha256": "044eaadf84b3d2f477efeadb465b955ed06c1bd331a4516d93e981c1d3328533",
+       "bytes": 984711,
+       "pages": 72
+      },
+      {
+       "format": "remarkable-paper-pro",
+       "source": "docsrc/eduard/zalensky-village-songs-1912-retold-en-v1-remarkable-paper-pro-content.pdf",
+       "file": "eduard/docs/village-songs-1912-retold-en/v1/zalensky-village-songs-1912-retold-en-v1-remarkable-paper-pro.pdf",
+       "sha256": "16c86d20be91161491c742deec1e62fc28559205d73b2a7460b5a9779d68e742",
+       "bytes": 962484,
+       "pages": 57
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "village-songs-1912-views-en",
+   "page": "eduard",
+   "lang": "en",
+   "file_stem": "zalensky-village-songs-1912-views-en",
+   "work": "What the Village Sings Today: Songs of the Pskov District (1912)",
+   "link_text": "Zalensky’s Views",
+   "desc": "Twenty-two of the author’s opinions about the songs and the village, each in his own words, with what he wrote on the same subject in 1908 and with the songs that bear him out or answer him back.",
+   "row_name": "Zalensky’s views",
+   "row_desc": "What he thought about love, vodka, the accordion and the lot of women, and what the songs reply.",
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-24",
+     "status": "released",
+     "released": "2026-12-24T14:19:00Z",
+     "changes": "First version on the site: twenty-two of the author’s opinions with quotations, counts and songs; Noir design: black cover with a gold frame, headings in Playfair Display, text in Literata. Three page formats: A4, A5 and reMarkable Paper Pro.",
+     "formats": [
+      {
+       "format": "a4",
+       "source": "docsrc/eduard/zalensky-village-songs-1912-views-en-v1-a4-content.pdf",
+       "file": "eduard/docs/village-songs-1912-views-en/v1/zalensky-village-songs-1912-views-en-v1-a4.pdf",
+       "sha256": "791b785284639bb6d08f71d478bb12d44bd41e44e47983562caa10dd0dd05dd9",
+       "bytes": 900850,
+       "pages": 28
+      },
+      {
+       "format": "a5",
+       "source": "docsrc/eduard/zalensky-village-songs-1912-views-en-v1-a5-content.pdf",
+       "file": "eduard/docs/village-songs-1912-views-en/v1/zalensky-village-songs-1912-views-en-v1-a5.pdf",
+       "sha256": "dedf27a7682b7f2ed97b88110a1dfa07d2390994d693efeb037b3ea3408a360b",
+       "bytes": 921007,
+       "pages": 45
+      },
+      {
+       "format": "remarkable-paper-pro",
+       "source": "docsrc/eduard/zalensky-village-songs-1912-views-en-v1-remarkable-paper-pro-content.pdf",
+       "file": "eduard/docs/village-songs-1912-views-en/v1/zalensky-village-songs-1912-views-en-v1-remarkable-paper-pro.pdf",
+       "sha256": "88580fd007195299e1f4ec79bd0e0b9584cb5cc502e511bacd6fa99ff5c7565b",
+       "bytes": 910936,
+       "pages": 35
       }
      ]
     }
