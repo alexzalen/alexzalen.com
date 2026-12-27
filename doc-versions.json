@@ -196,7 +196,6 @@
    "desc": "Вся книга в современной орфографии, с примечаниями о словах, должностях, мерах, растениях, поверьях и обрядах, словарём народных слов и списком исправленных опечаток.",
    "row_name": "Современный текст с примечаниями",
    "row_desc": "Вся книга в современной орфографии, с примечаниями.",
-   "start": true,
    "versions": [
     {
      "v": 1,
@@ -288,7 +287,6 @@
    "link_text": "English translation with notes",
    "desc": "The whole book in English, with notes and a glossary of folk words.",
    "row_desc": "The whole book in English, with notes and a glossary of folk words.",
-   "start": true,
    "versions": [
     {
      "v": 1,
@@ -472,7 +470,6 @@
    "desc": "Вся брошюра в современной орфографии, с примечаниями о словах, учреждениях, должностях, событиях и цифрах, таблицей вспышек холеры, списком исправленных опечаток и словарём терминов.",
    "row_name": "Современный текст с примечаниями",
    "row_desc": "Вся брошюра в современной орфографии, с примечаниями.",
-   "start": true,
    "versions": [
     {
      "v": 1,
@@ -564,7 +561,6 @@
    "link_text": "English translation with notes",
    "desc": "The whole pamphlet in English, with notes, a table of the cholera outbreaks, a list of the original’s errors and a glossary of Russian terms.",
    "row_desc": "The whole pamphlet in English, with notes and a glossary of terms.",
-   "start": true,
    "versions": [
     {
      "v": 1,
@@ -748,7 +744,6 @@
    "desc": "Вся брошюра в современной орфографии, с примечаниями: люди, лекарства, старые слова и то, что медицина знает сегодня. В конце список исправленных опечаток.",
    "row_name": "Современный текст с примечаниями",
    "row_desc": "Вся брошюра в современной орфографии; примечания говорят и о том, что медицина знает сегодня.",
-   "start": true,
    "versions": [
     {
      "v": 1,
@@ -840,7 +835,6 @@
    "link_text": "English translation with notes",
    "desc": "The whole pamphlet in English, with notes on people, medicines and old words, and on what medicine knows today; a list of the corrected misprints.",
    "row_desc": "The whole pamphlet in English; the notes also say what medicine knows today.",
-   "start": true,
    "versions": [
     {
      "v": 1,
@@ -1024,7 +1018,6 @@
    "desc": "Вся брошюра в современной орфографии, с примечаниями: люди, лекарства, старые слова и то, что медицина знает о гриппе сегодня. В конце список исправленных опечаток.",
    "row_name": "Современный текст с примечаниями",
    "row_desc": "Вся брошюра в современной орфографии; примечания говорят и о том, что медицина знает сегодня.",
-   "start": true,
    "versions": [
     {
      "v": 1,
@@ -1116,7 +1109,6 @@
    "link_text": "English translation with notes",
    "desc": "The whole pamphlet in English, with notes on people, medicines and old words, and on what medicine knows about influenza today; a list of the corrected misprints.",
    "row_desc": "The whole pamphlet in English; the notes also say what medicine knows today.",
-   "start": true,
    "versions": [
     {
      "v": 1,
@@ -1300,7 +1292,6 @@
    "desc": "Вся книга в современной орфографии: очерки и все 993 песни, с примечаниями о словах, вещах и обычаях, словарём народных слов и списком исправленных опечаток.",
    "row_name": "Современный текст с примечаниями",
    "row_desc": "Очерки и все 993 песни, с примечаниями и словарём народных слов.",
-   "start": true,
    "versions": [
     {
      "v": 1,
@@ -1438,7 +1429,6 @@
    "link_text": "English translation with notes",
    "desc": "The whole book in English: Zalensky’s essays and all 993 songs in rhythmical English, with the plain meaning under each song, notes and a glossary.",
    "row_desc": "The essays and all 993 songs in rhythmical English, the plain meaning under each, with notes.",
-   "start": true,
    "versions": [
     {
      "v": 1,
